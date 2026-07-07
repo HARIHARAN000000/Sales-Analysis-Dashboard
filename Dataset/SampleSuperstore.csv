@@ -1,0 +1,501 @@
+Order_ID,Order_Date,Ship_Date,Ship_Mode,Customer_ID,Customer_Name,Segment,Country,City,State,Postal_Code,Region,Product_ID,Category,Sub_Category,Product_Name,Sales,Quantity,Discount,Profit
+ORD0001,2025-06-13,2025-06-15,Standard Class,CUST087,Meena Das,Consumer,India,Bengaluru,Karnataka,719176,South,PROD055,Furniture,Table,Table Model 2,11548.93,1,0.0,1154.89
+ORD0002,2025-01-24,2025-01-27,Standard Class,CUST029,Kiran Patel,Home Office,India,Delhi,Delhi,391704,North,PROD001,Furniture,Chair,Chair Model 6,10342.46,7,0.3,-517.12
+ORD0003,2025-03-29,2025-04-02,Standard Class,CUST013,Asha Devi,Corporate,India,Hyderabad,Telangana,733052,South,PROD034,Furniture,Chair,Chair Model 2,5559.41,8,0.3,-277.97
+ORD0004,2025-05-18,2025-05-20,Standard Class,CUST074,Sneha R,Home Office,India,Delhi,Delhi,172933,North,PROD006,Office Supplies,Paper,Paper Model 8,15012.32,5,0.2,0.0
+ORD0005,2025-01-21,2025-01-24,Standard Class,CUST021,Asha Devi,Corporate,India,Hyderabad,Telangana,319684,South,PROD035,Furniture,Table,Table Model 3,22943.81,10,0.2,0.0
+ORD0006,2025-06-12,2025-06-15,Standard Class,CUST119,Meena Das,Consumer,India,Bengaluru,Karnataka,817870,South,PROD042,Technology,Laptop,Laptop Model 2,23381.88,4,0.2,0.0
+ORD0007,2025-01-09,2025-01-13,Standard Class,CUST028,Kiran Patel,Corporate,India,Chennai,Tamil Nadu,774079,South,PROD059,Office Supplies,Binder,Binder Model 5,10943.65,5,0.2,0.0
+ORD0008,2025-02-05,2025-02-08,Standard Class,CUST047,Sneha R,Consumer,India,Kolkata,West Bengal,634277,East,PROD064,Technology,Mouse,Mouse Model 3,29437.01,1,0.3,-1471.85
+ORD0009,2025-01-29,2025-02-01,Standard Class,CUST050,Rahul Sharma,Home Office,India,Kolkata,West Bengal,590785,East,PROD068,Technology,Laptop,Laptop Model 9,21396.92,9,0.0,2139.69
+ORD0010,2025-01-03,2025-01-10,Standard Class,CUST099,Asha Devi,Consumer,India,Kolkata,West Bengal,407757,East,PROD056,Technology,Laptop,Laptop Model 6,44297.03,8,0.2,0.0
+ORD0011,2025-01-01,2025-01-08,Standard Class,CUST112,Vikram Singh,Home Office,India,Delhi,Delhi,632323,North,PROD078,Technology,Mouse,Mouse Model 7,38217.13,3,0.0,3821.71
+ORD0012,2025-04-06,2025-04-09,Standard Class,CUST015,Asha Devi,Corporate,India,Delhi,Delhi,351083,North,PROD008,Technology,Laptop,Laptop Model 8,16545.72,10,0.0,1654.57
+ORD0013,2025-01-21,2025-01-23,Standard Class,CUST017,Kiran Patel,Home Office,India,Chennai,Tamil Nadu,273148,South,PROD034,Technology,Mouse,Mouse Model 17,48910.23,10,0.1,2445.51
+ORD0014,2025-04-19,2025-04-22,Standard Class,CUST057,Meena Das,Corporate,India,Kolkata,West Bengal,226882,East,PROD032,Technology,Laptop,Laptop Model 8,15929.96,2,0.2,0.0
+ORD0015,2025-03-28,2025-03-30,Standard Class,CUST091,Ravi Kumar,Consumer,India,Delhi,Delhi,170674,North,PROD005,Technology,Laptop,Laptop Model 11,11400.76,2,0.0,1140.08
+ORD0016,2025-05-12,2025-05-15,Standard Class,CUST032,Kiran Patel,Corporate,India,Bengaluru,Karnataka,299659,South,PROD013,Office Supplies,Binder,Binder Model 4,27192.08,7,0.3,-1359.6
+ORD0017,2025-04-01,2025-04-06,Standard Class,CUST008,Rahul Sharma,Home Office,India,Kolkata,West Bengal,455784,East,PROD014,Office Supplies,Binder,Binder Model 8,3181.47,4,0.0,318.15
+ORD0018,2025-02-18,2025-02-24,Standard Class,CUST032,Priya Singh,Corporate,India,Mumbai,Maharashtra,947272,West,PROD071,Office Supplies,Paper,Paper Model 4,9582.66,1,0.3,-479.13
+ORD0019,2025-06-16,2025-06-22,Standard Class,CUST062,Sneha R,Corporate,India,Bengaluru,Karnataka,161483,South,PROD022,Furniture,Chair,Chair Model 13,8732.4,1,0.3,-436.62
+ORD0020,2025-04-10,2025-04-14,Standard Class,CUST020,Sneha R,Corporate,India,Mumbai,Maharashtra,328275,West,PROD008,Office Supplies,Binder,Binder Model 19,34981.28,9,0.3,-1749.06
+ORD0021,2025-01-16,2025-01-23,Standard Class,CUST008,Meena Das,Consumer,India,Chennai,Tamil Nadu,992697,South,PROD024,Office Supplies,Paper,Paper Model 3,29416.79,10,0.1,1470.84
+ORD0022,2025-01-18,2025-01-25,Standard Class,CUST075,John Peter,Consumer,India,Chennai,Tamil Nadu,749468,South,PROD011,Furniture,Table,Table Model 14,47109.01,10,0.1,2355.45
+ORD0023,2025-05-25,2025-05-31,Standard Class,CUST031,Vikram Singh,Corporate,India,Bengaluru,Karnataka,237235,South,PROD039,Office Supplies,Binder,Binder Model 15,33651.44,6,0.2,0.0
+ORD0024,2025-01-19,2025-01-21,Standard Class,CUST017,Asha Devi,Consumer,India,Chennai,Tamil Nadu,356150,South,PROD048,Office Supplies,Paper,Paper Model 10,27112.9,3,0.2,0.0
+ORD0025,2025-04-23,2025-04-29,Standard Class,CUST086,Meena Das,Corporate,India,Delhi,Delhi,795613,North,PROD014,Technology,Mouse,Mouse Model 5,49200.74,5,0.0,4920.07
+ORD0026,2025-01-30,2025-02-01,Standard Class,CUST092,Asha Devi,Consumer,India,Hyderabad,Telangana,820892,South,PROD034,Technology,Laptop,Laptop Model 17,14446.94,8,0.1,722.35
+ORD0027,2025-03-06,2025-03-08,Standard Class,CUST099,Arun Kumar,Home Office,India,Hyderabad,Telangana,374680,South,PROD021,Furniture,Table,Table Model 15,2682.29,9,0.2,0.0
+ORD0028,2025-06-30,2025-07-05,Standard Class,CUST070,Ravi Kumar,Corporate,India,Chennai,Tamil Nadu,710805,South,PROD071,Technology,Laptop,Laptop Model 5,4224.57,7,0.1,211.23
+ORD0029,2025-02-02,2025-02-04,Standard Class,CUST088,Sneha R,Home Office,India,Chennai,Tamil Nadu,207786,South,PROD046,Office Supplies,Binder,Binder Model 18,44996.77,7,0.1,2249.84
+ORD0030,2025-06-08,2025-06-15,Standard Class,CUST113,Rahul Sharma,Consumer,India,Bengaluru,Karnataka,288073,South,PROD043,Furniture,Chair,Chair Model 14,48822.2,4,0.1,2441.11
+ORD0031,2025-03-10,2025-03-13,Standard Class,CUST029,Sneha R,Corporate,India,Mumbai,Maharashtra,466643,West,PROD040,Technology,Laptop,Laptop Model 8,43672.26,4,0.3,-2183.61
+ORD0032,2025-01-07,2025-01-14,Standard Class,CUST099,Vikram Singh,Corporate,India,Hyderabad,Telangana,772642,South,PROD066,Furniture,Table,Table Model 13,14290.85,9,0.0,1429.09
+ORD0033,2025-03-26,2025-03-28,Standard Class,CUST005,Priya Singh,Home Office,India,Bengaluru,Karnataka,555673,South,PROD045,Furniture,Table,Table Model 11,29239.19,7,0.2,0.0
+ORD0034,2025-06-05,2025-06-11,Standard Class,CUST091,Rahul Sharma,Consumer,India,Delhi,Delhi,645175,North,PROD069,Furniture,Table,Table Model 7,9908.9,6,0.0,990.89
+ORD0035,2025-04-21,2025-04-23,Standard Class,CUST093,Vikram Singh,Home Office,India,Delhi,Delhi,424308,North,PROD053,Technology,Mouse,Mouse Model 11,16038.82,7,0.0,1603.88
+ORD0036,2025-06-28,2025-07-02,Standard Class,CUST087,Arun Kumar,Home Office,India,Bengaluru,Karnataka,696750,South,PROD039,Technology,Laptop,Laptop Model 13,21312.09,9,0.3,-1065.6
+ORD0037,2025-01-01,2025-01-05,Standard Class,CUST060,Kiran Patel,Corporate,India,Mumbai,Maharashtra,808446,West,PROD028,Office Supplies,Paper,Paper Model 17,39395.06,8,0.2,0.0
+ORD0038,2025-02-13,2025-02-20,Standard Class,CUST012,Sneha R,Home Office,India,Delhi,Delhi,425498,North,PROD029,Furniture,Table,Table Model 7,33360.76,3,0.2,0.0
+ORD0039,2025-01-07,2025-01-09,Standard Class,CUST059,Rahul Sharma,Home Office,India,Delhi,Delhi,703634,North,PROD025,Furniture,Table,Table Model 13,42562.02,8,0.0,4256.2
+ORD0040,2025-04-13,2025-04-16,Standard Class,CUST023,Meena Das,Corporate,India,Chennai,Tamil Nadu,152657,South,PROD072,Furniture,Chair,Chair Model 8,39031.81,2,0.1,1951.59
+ORD0041,2025-04-27,2025-04-30,Standard Class,CUST107,Meena Das,Corporate,India,Mumbai,Maharashtra,266889,West,PROD061,Office Supplies,Binder,Binder Model 15,30826.29,5,0.3,-1541.31
+ORD0042,2025-03-05,2025-03-12,Standard Class,CUST010,Vikram Singh,Consumer,India,Kolkata,West Bengal,384913,East,PROD043,Office Supplies,Binder,Binder Model 11,12342.67,9,0.3,-617.13
+ORD0043,2025-01-21,2025-01-24,Standard Class,CUST009,Rahul Sharma,Corporate,India,Mumbai,Maharashtra,446954,West,PROD070,Furniture,Chair,Chair Model 15,34850.52,7,0.1,1742.53
+ORD0044,2025-01-16,2025-01-19,Standard Class,CUST110,John Peter,Corporate,India,Delhi,Delhi,600149,North,PROD001,Office Supplies,Binder,Binder Model 12,47330.07,5,0.0,4733.01
+ORD0045,2025-04-10,2025-04-15,Standard Class,CUST063,Ravi Kumar,Corporate,India,Mumbai,Maharashtra,452457,West,PROD052,Technology,Laptop,Laptop Model 6,11361.37,8,0.3,-568.07
+ORD0046,2025-02-02,2025-02-08,Standard Class,CUST011,Rahul Sharma,Consumer,India,Mumbai,Maharashtra,584125,West,PROD024,Technology,Laptop,Laptop Model 2,29798.69,5,0.0,2979.87
+ORD0047,2025-04-08,2025-04-12,Standard Class,CUST036,Rahul Sharma,Corporate,India,Hyderabad,Telangana,975467,South,PROD011,Furniture,Table,Table Model 16,17206.28,1,0.3,-860.31
+ORD0048,2025-05-19,2025-05-21,Standard Class,CUST097,Ravi Kumar,Consumer,India,Kolkata,West Bengal,309044,East,PROD003,Office Supplies,Paper,Paper Model 20,3896.61,3,0.0,389.66
+ORD0049,2025-03-03,2025-03-06,Standard Class,CUST090,Vikram Singh,Corporate,India,Delhi,Delhi,275939,North,PROD078,Office Supplies,Paper,Paper Model 20,47413.97,2,0.3,-2370.7
+ORD0050,2025-02-11,2025-02-15,Standard Class,CUST051,Sneha R,Consumer,India,Hyderabad,Telangana,720859,South,PROD032,Furniture,Chair,Chair Model 4,29001.94,5,0.3,-1450.1
+ORD0051,2025-06-25,2025-07-01,Standard Class,CUST009,Meena Das,Home Office,India,Hyderabad,Telangana,457806,South,PROD002,Furniture,Chair,Chair Model 14,26870.89,8,0.2,0.0
+ORD0052,2025-01-28,2025-02-02,Standard Class,CUST094,Meena Das,Home Office,India,Kolkata,West Bengal,383201,East,PROD079,Office Supplies,Binder,Binder Model 18,8073.06,8,0.1,403.65
+ORD0053,2025-04-30,2025-05-05,Standard Class,CUST036,Kiran Patel,Consumer,India,Hyderabad,Telangana,886931,South,PROD060,Technology,Mouse,Mouse Model 19,42659.8,10,0.0,4265.98
+ORD0054,2025-06-21,2025-06-26,Standard Class,CUST063,Sneha R,Corporate,India,Mumbai,Maharashtra,936587,West,PROD034,Office Supplies,Paper,Paper Model 11,42622.17,5,0.1,2131.11
+ORD0055,2025-06-02,2025-06-09,Standard Class,CUST031,Rahul Sharma,Corporate,India,Delhi,Delhi,682144,North,PROD031,Office Supplies,Paper,Paper Model 16,47429.1,8,0.0,4742.91
+ORD0056,2025-04-25,2025-04-27,Standard Class,CUST040,John Peter,Corporate,India,Bengaluru,Karnataka,596249,South,PROD071,Furniture,Table,Table Model 17,20517.86,6,0.1,1025.89
+ORD0057,2025-04-19,2025-04-26,Standard Class,CUST040,Vikram Singh,Consumer,India,Hyderabad,Telangana,226516,South,PROD025,Technology,Mouse,Mouse Model 11,35291.32,2,0.2,0.0
+ORD0058,2025-05-18,2025-05-25,Standard Class,CUST093,John Peter,Home Office,India,Bengaluru,Karnataka,725780,South,PROD037,Furniture,Chair,Chair Model 4,37060.93,4,0.2,0.0
+ORD0059,2025-03-17,2025-03-20,Standard Class,CUST036,Ravi Kumar,Consumer,India,Hyderabad,Telangana,680238,South,PROD038,Office Supplies,Paper,Paper Model 5,1200.34,8,0.1,60.02
+ORD0060,2025-01-27,2025-01-29,Standard Class,CUST024,Ravi Kumar,Corporate,India,Mumbai,Maharashtra,600935,West,PROD015,Technology,Mouse,Mouse Model 3,24196.35,7,0.2,0.0
+ORD0061,2025-05-06,2025-05-08,Standard Class,CUST011,Sneha R,Consumer,India,Bengaluru,Karnataka,685181,South,PROD054,Technology,Laptop,Laptop Model 20,7885.28,10,0.2,0.0
+ORD0062,2025-06-08,2025-06-11,Standard Class,CUST111,John Peter,Corporate,India,Mumbai,Maharashtra,420214,West,PROD073,Technology,Mouse,Mouse Model 20,45470.97,1,0.2,0.0
+ORD0063,2025-06-06,2025-06-13,Standard Class,CUST021,Sneha R,Consumer,India,Kolkata,West Bengal,678805,East,PROD010,Furniture,Chair,Chair Model 6,10945.75,1,0.0,1094.58
+ORD0064,2025-04-15,2025-04-20,Standard Class,CUST091,Vikram Singh,Home Office,India,Hyderabad,Telangana,576086,South,PROD010,Technology,Mouse,Mouse Model 8,2115.67,5,0.2,0.0
+ORD0065,2025-06-10,2025-06-16,Standard Class,CUST083,Arun Kumar,Corporate,India,Mumbai,Maharashtra,966785,West,PROD019,Technology,Laptop,Laptop Model 3,6181.43,1,0.1,309.07
+ORD0066,2025-02-12,2025-02-16,Standard Class,CUST090,Rahul Sharma,Corporate,India,Mumbai,Maharashtra,624783,West,PROD070,Technology,Mouse,Mouse Model 16,6655.51,8,0.2,0.0
+ORD0067,2025-01-21,2025-01-27,Standard Class,CUST004,Priya Singh,Consumer,India,Kolkata,West Bengal,807053,East,PROD074,Furniture,Table,Table Model 19,16454.92,1,0.2,0.0
+ORD0068,2025-06-22,2025-06-26,Standard Class,CUST118,Vikram Singh,Consumer,India,Bengaluru,Karnataka,713762,South,PROD056,Technology,Laptop,Laptop Model 16,23789.79,2,0.3,-1189.49
+ORD0069,2025-05-01,2025-05-05,Standard Class,CUST043,Rahul Sharma,Home Office,India,Hyderabad,Telangana,619536,South,PROD037,Office Supplies,Binder,Binder Model 13,33671.61,9,0.1,1683.58
+ORD0070,2025-01-10,2025-01-15,Standard Class,CUST111,Meena Das,Consumer,India,Hyderabad,Telangana,789606,South,PROD070,Furniture,Table,Table Model 15,16502.05,7,0.3,-825.1
+ORD0071,2025-01-14,2025-01-17,Standard Class,CUST098,Ravi Kumar,Consumer,India,Delhi,Delhi,380028,North,PROD071,Technology,Mouse,Mouse Model 5,37943.94,5,0.3,-1897.2
+ORD0072,2025-04-23,2025-04-30,Standard Class,CUST091,Arun Kumar,Corporate,India,Chennai,Tamil Nadu,677596,South,PROD002,Office Supplies,Paper,Paper Model 18,48670.77,7,0.1,2433.54
+ORD0073,2025-01-24,2025-01-27,Standard Class,CUST064,Vikram Singh,Home Office,India,Chennai,Tamil Nadu,839677,South,PROD035,Furniture,Table,Table Model 14,32561.63,8,0.1,1628.08
+ORD0074,2025-05-01,2025-05-04,Standard Class,CUST111,Priya Singh,Corporate,India,Mumbai,Maharashtra,910208,West,PROD054,Office Supplies,Paper,Paper Model 11,9935.21,9,0.1,496.76
+ORD0075,2025-03-10,2025-03-12,Standard Class,CUST111,Arun Kumar,Corporate,India,Delhi,Delhi,664742,North,PROD062,Office Supplies,Binder,Binder Model 12,29206.21,6,0.3,-1460.31
+ORD0076,2025-05-22,2025-05-28,Standard Class,CUST074,Rahul Sharma,Consumer,India,Hyderabad,Telangana,997594,South,PROD053,Office Supplies,Binder,Binder Model 2,43545.28,6,0.1,2177.26
+ORD0077,2025-05-02,2025-05-09,Standard Class,CUST064,Ravi Kumar,Consumer,India,Kolkata,West Bengal,626690,East,PROD076,Office Supplies,Binder,Binder Model 11,39723.49,2,0.1,1986.17
+ORD0078,2025-04-23,2025-04-25,Standard Class,CUST112,Arun Kumar,Consumer,India,Chennai,Tamil Nadu,592296,South,PROD034,Technology,Mouse,Mouse Model 11,36260.97,10,0.3,-1813.05
+ORD0079,2025-06-27,2025-07-02,Standard Class,CUST041,Kiran Patel,Home Office,India,Hyderabad,Telangana,137642,South,PROD080,Technology,Laptop,Laptop Model 3,42690.9,4,0.3,-2134.54
+ORD0080,2025-06-11,2025-06-18,Standard Class,CUST098,Priya Singh,Corporate,India,Kolkata,West Bengal,274446,East,PROD039,Office Supplies,Paper,Paper Model 1,4973.78,1,0.0,497.38
+ORD0081,2025-03-25,2025-03-27,Standard Class,CUST068,Rahul Sharma,Home Office,India,Hyderabad,Telangana,814919,South,PROD024,Office Supplies,Binder,Binder Model 6,21819.0,3,0.1,1090.95
+ORD0082,2025-01-21,2025-01-27,Standard Class,CUST030,Kiran Patel,Home Office,India,Mumbai,Maharashtra,366314,West,PROD059,Office Supplies,Paper,Paper Model 9,45685.04,1,0.1,2284.25
+ORD0083,2025-04-30,2025-05-04,Standard Class,CUST076,Vikram Singh,Home Office,India,Chennai,Tamil Nadu,544920,South,PROD033,Technology,Laptop,Laptop Model 15,22365.62,5,0.2,0.0
+ORD0084,2025-02-20,2025-02-25,Standard Class,CUST074,Vikram Singh,Home Office,India,Bengaluru,Karnataka,409571,South,PROD003,Office Supplies,Paper,Paper Model 13,19377.53,5,0.2,0.0
+ORD0085,2025-01-03,2025-01-09,Standard Class,CUST100,Sneha R,Home Office,India,Delhi,Delhi,940886,North,PROD046,Technology,Laptop,Laptop Model 8,37386.02,4,0.2,0.0
+ORD0086,2025-06-08,2025-06-12,Standard Class,CUST040,Kiran Patel,Consumer,India,Kolkata,West Bengal,707727,East,PROD047,Technology,Laptop,Laptop Model 5,5309.61,2,0.0,530.96
+ORD0087,2025-03-17,2025-03-21,Standard Class,CUST068,Meena Das,Corporate,India,Bengaluru,Karnataka,970813,South,PROD022,Technology,Mouse,Mouse Model 9,10439.34,8,0.2,0.0
+ORD0088,2025-03-17,2025-03-24,Standard Class,CUST097,Sneha R,Home Office,India,Mumbai,Maharashtra,859396,West,PROD051,Office Supplies,Paper,Paper Model 18,48163.22,6,0.1,2408.16
+ORD0089,2025-01-24,2025-01-29,Standard Class,CUST087,Vikram Singh,Home Office,India,Delhi,Delhi,499534,North,PROD048,Furniture,Table,Table Model 4,6617.64,4,0.2,0.0
+ORD0090,2025-05-01,2025-05-03,Standard Class,CUST082,Kiran Patel,Home Office,India,Delhi,Delhi,416869,North,PROD053,Technology,Mouse,Mouse Model 4,11457.68,3,0.0,1145.77
+ORD0091,2025-01-12,2025-01-14,Standard Class,CUST050,Kiran Patel,Corporate,India,Chennai,Tamil Nadu,803055,South,PROD070,Office Supplies,Binder,Binder Model 14,5311.0,10,0.1,265.55
+ORD0092,2025-02-09,2025-02-14,Standard Class,CUST005,Asha Devi,Consumer,India,Mumbai,Maharashtra,564920,West,PROD057,Technology,Laptop,Laptop Model 8,30974.78,6,0.2,0.0
+ORD0093,2025-01-26,2025-02-02,Standard Class,CUST016,Kiran Patel,Consumer,India,Chennai,Tamil Nadu,794963,South,PROD028,Office Supplies,Binder,Binder Model 20,20207.91,1,0.1,1010.4
+ORD0094,2025-01-13,2025-01-17,Standard Class,CUST076,Sneha R,Consumer,India,Delhi,Delhi,444519,North,PROD019,Furniture,Chair,Chair Model 20,10657.68,1,0.1,532.88
+ORD0095,2025-03-12,2025-03-15,Standard Class,CUST017,Ravi Kumar,Corporate,India,Bengaluru,Karnataka,928358,South,PROD031,Furniture,Table,Table Model 19,5941.35,6,0.0,594.14
+ORD0096,2025-01-05,2025-01-08,Standard Class,CUST096,Priya Singh,Corporate,India,Bengaluru,Karnataka,570050,South,PROD047,Office Supplies,Paper,Paper Model 17,37215.04,10,0.0,3721.5
+ORD0097,2025-01-28,2025-02-02,Standard Class,CUST059,Ravi Kumar,Consumer,India,Delhi,Delhi,602248,North,PROD052,Technology,Laptop,Laptop Model 14,2646.57,2,0.2,0.0
+ORD0098,2025-05-06,2025-05-13,Standard Class,CUST009,Arun Kumar,Corporate,India,Chennai,Tamil Nadu,754644,South,PROD075,Office Supplies,Paper,Paper Model 18,16444.54,6,0.1,822.23
+ORD0099,2025-04-08,2025-04-14,Standard Class,CUST013,Priya Singh,Home Office,India,Mumbai,Maharashtra,782535,West,PROD071,Technology,Mouse,Mouse Model 7,25524.78,7,0.3,-1276.24
+ORD0100,2025-04-26,2025-04-29,Standard Class,CUST041,Rahul Sharma,Corporate,India,Mumbai,Maharashtra,797416,West,PROD033,Office Supplies,Binder,Binder Model 12,20237.14,3,0.0,2023.71
+ORD0101,2025-06-25,2025-06-30,Standard Class,CUST096,Asha Devi,Consumer,India,Chennai,Tamil Nadu,683397,South,PROD008,Furniture,Chair,Chair Model 19,5114.89,9,0.0,511.49
+ORD0102,2025-05-24,2025-05-28,Standard Class,CUST112,Ravi Kumar,Corporate,India,Mumbai,Maharashtra,729575,West,PROD040,Technology,Laptop,Laptop Model 12,18003.1,2,0.3,-900.15
+ORD0103,2025-05-28,2025-06-03,Standard Class,CUST045,Meena Das,Corporate,India,Kolkata,West Bengal,220465,East,PROD036,Furniture,Chair,Chair Model 19,24368.38,4,0.0,2436.84
+ORD0104,2025-04-20,2025-04-26,Standard Class,CUST004,Arun Kumar,Corporate,India,Delhi,Delhi,836833,North,PROD040,Technology,Laptop,Laptop Model 11,46489.67,6,0.2,0.0
+ORD0105,2025-01-02,2025-01-05,Standard Class,CUST012,Meena Das,Consumer,India,Chennai,Tamil Nadu,494468,South,PROD054,Furniture,Table,Table Model 15,7522.8,6,0.0,752.28
+ORD0106,2025-02-10,2025-02-14,Standard Class,CUST020,Arun Kumar,Home Office,India,Delhi,Delhi,152179,North,PROD011,Office Supplies,Binder,Binder Model 9,30013.08,8,0.0,3001.31
+ORD0107,2025-06-19,2025-06-24,Standard Class,CUST045,Rahul Sharma,Consumer,India,Mumbai,Maharashtra,397005,West,PROD076,Office Supplies,Binder,Binder Model 16,14021.76,9,0.0,1402.18
+ORD0108,2025-06-20,2025-06-24,Standard Class,CUST001,Sneha R,Corporate,India,Mumbai,Maharashtra,321494,West,PROD018,Furniture,Chair,Chair Model 9,49230.06,5,0.0,4923.01
+ORD0109,2025-03-25,2025-03-27,Standard Class,CUST049,Meena Das,Home Office,India,Kolkata,West Bengal,341288,East,PROD065,Furniture,Table,Table Model 18,21817.42,6,0.1,1090.87
+ORD0110,2025-01-19,2025-01-24,Standard Class,CUST111,Asha Devi,Home Office,India,Mumbai,Maharashtra,550137,West,PROD074,Technology,Laptop,Laptop Model 13,1427.71,7,0.0,142.77
+ORD0111,2025-03-16,2025-03-18,Standard Class,CUST107,Asha Devi,Consumer,India,Hyderabad,Telangana,557925,South,PROD014,Office Supplies,Paper,Paper Model 8,9007.72,7,0.3,-450.39
+ORD0112,2025-05-31,2025-06-05,Standard Class,CUST029,Asha Devi,Consumer,India,Mumbai,Maharashtra,180089,West,PROD066,Technology,Laptop,Laptop Model 4,43590.96,9,0.2,0.0
+ORD0113,2025-05-11,2025-05-14,Standard Class,CUST031,Priya Singh,Consumer,India,Kolkata,West Bengal,368402,East,PROD026,Office Supplies,Binder,Binder Model 6,47932.06,10,0.1,2396.6
+ORD0114,2025-02-09,2025-02-16,Standard Class,CUST088,John Peter,Home Office,India,Kolkata,West Bengal,766158,East,PROD080,Furniture,Chair,Chair Model 11,24958.79,6,0.3,-1247.94
+ORD0115,2025-02-08,2025-02-13,Standard Class,CUST076,Ravi Kumar,Corporate,India,Mumbai,Maharashtra,631981,West,PROD010,Furniture,Table,Table Model 10,31753.56,8,0.2,0.0
+ORD0116,2025-04-26,2025-04-28,Standard Class,CUST079,John Peter,Home Office,India,Hyderabad,Telangana,503159,South,PROD060,Furniture,Table,Table Model 19,4298.18,9,0.0,429.82
+ORD0117,2025-01-11,2025-01-16,Standard Class,CUST008,Kiran Patel,Consumer,India,Hyderabad,Telangana,950360,South,PROD044,Technology,Laptop,Laptop Model 3,30447.79,9,0.1,1522.39
+ORD0118,2025-06-15,2025-06-18,Standard Class,CUST068,Meena Das,Home Office,India,Kolkata,West Bengal,266457,East,PROD047,Furniture,Chair,Chair Model 12,22169.03,5,0.3,-1108.45
+ORD0119,2025-04-10,2025-04-15,Standard Class,CUST043,Priya Singh,Home Office,India,Kolkata,West Bengal,811332,East,PROD050,Office Supplies,Paper,Paper Model 10,32541.62,5,0.0,3254.16
+ORD0120,2025-06-18,2025-06-24,Standard Class,CUST118,Asha Devi,Corporate,India,Chennai,Tamil Nadu,787923,South,PROD051,Furniture,Table,Table Model 5,29345.61,10,0.1,1467.28
+ORD0121,2025-01-22,2025-01-26,Standard Class,CUST086,Meena Das,Consumer,India,Kolkata,West Bengal,777406,East,PROD055,Technology,Mouse,Mouse Model 17,39687.27,6,0.1,1984.36
+ORD0122,2025-01-05,2025-01-09,Standard Class,CUST025,Sneha R,Consumer,India,Bengaluru,Karnataka,262471,South,PROD010,Office Supplies,Paper,Paper Model 10,17415.75,2,0.3,-870.79
+ORD0123,2025-05-10,2025-05-16,Standard Class,CUST077,Rahul Sharma,Consumer,India,Kolkata,West Bengal,270128,East,PROD024,Technology,Laptop,Laptop Model 20,17169.84,3,0.1,858.49
+ORD0124,2025-04-23,2025-04-25,Standard Class,CUST079,Vikram Singh,Home Office,India,Kolkata,West Bengal,921874,East,PROD058,Office Supplies,Binder,Binder Model 8,36119.49,9,0.3,-1805.97
+ORD0125,2025-03-03,2025-03-07,Standard Class,CUST060,Vikram Singh,Corporate,India,Hyderabad,Telangana,627335,South,PROD068,Office Supplies,Paper,Paper Model 14,34076.19,3,0.3,-1703.81
+ORD0126,2025-02-21,2025-02-27,Standard Class,CUST071,Priya Singh,Home Office,India,Chennai,Tamil Nadu,986982,South,PROD067,Furniture,Table,Table Model 4,32238.36,5,0.2,0.0
+ORD0127,2025-01-22,2025-01-25,Standard Class,CUST012,Sneha R,Corporate,India,Delhi,Delhi,466566,North,PROD004,Office Supplies,Binder,Binder Model 14,7793.76,1,0.3,-389.69
+ORD0128,2025-04-12,2025-04-18,Standard Class,CUST029,Ravi Kumar,Corporate,India,Mumbai,Maharashtra,203896,West,PROD043,Office Supplies,Paper,Paper Model 5,49729.0,3,0.2,0.0
+ORD0129,2025-01-10,2025-01-14,Standard Class,CUST116,Priya Singh,Consumer,India,Kolkata,West Bengal,368355,East,PROD028,Office Supplies,Paper,Paper Model 5,23720.95,9,0.0,2372.1
+ORD0130,2025-06-05,2025-06-11,Standard Class,CUST007,Sneha R,Corporate,India,Hyderabad,Telangana,769989,South,PROD080,Office Supplies,Paper,Paper Model 15,12263.19,2,0.0,1226.32
+ORD0131,2025-01-29,2025-02-03,Standard Class,CUST092,Arun Kumar,Corporate,India,Kolkata,West Bengal,550089,East,PROD001,Technology,Laptop,Laptop Model 20,26011.1,6,0.1,1300.56
+ORD0132,2025-03-03,2025-03-09,Standard Class,CUST009,Meena Das,Home Office,India,Kolkata,West Bengal,631971,East,PROD065,Office Supplies,Paper,Paper Model 18,33576.64,1,0.2,0.0
+ORD0133,2025-04-10,2025-04-15,Standard Class,CUST046,Priya Singh,Corporate,India,Hyderabad,Telangana,352838,South,PROD014,Furniture,Table,Table Model 19,13055.69,6,0.0,1305.57
+ORD0134,2025-02-04,2025-02-06,Standard Class,CUST090,Kiran Patel,Home Office,India,Kolkata,West Bengal,291132,East,PROD018,Office Supplies,Binder,Binder Model 3,9166.91,8,0.3,-458.35
+ORD0135,2025-01-10,2025-01-14,Standard Class,CUST120,Vikram Singh,Home Office,India,Bengaluru,Karnataka,517568,South,PROD070,Furniture,Chair,Chair Model 16,44346.62,5,0.2,0.0
+ORD0136,2025-01-10,2025-01-17,Standard Class,CUST111,Asha Devi,Corporate,India,Hyderabad,Telangana,230521,South,PROD048,Furniture,Table,Table Model 14,43175.86,7,0.0,4317.59
+ORD0137,2025-04-23,2025-04-28,Standard Class,CUST119,Meena Das,Corporate,India,Mumbai,Maharashtra,940064,West,PROD011,Office Supplies,Paper,Paper Model 14,34757.39,2,0.2,0.0
+ORD0138,2025-04-21,2025-04-27,Standard Class,CUST085,Vikram Singh,Corporate,India,Hyderabad,Telangana,567576,South,PROD078,Furniture,Table,Table Model 14,5578.6,3,0.2,0.0
+ORD0139,2025-06-26,2025-07-01,Standard Class,CUST079,Rahul Sharma,Corporate,India,Chennai,Tamil Nadu,770532,South,PROD008,Office Supplies,Binder,Binder Model 3,36477.31,7,0.2,0.0
+ORD0140,2025-04-04,2025-04-10,Standard Class,CUST005,Arun Kumar,Consumer,India,Chennai,Tamil Nadu,347459,South,PROD047,Technology,Laptop,Laptop Model 12,7567.58,7,0.3,-378.38
+ORD0141,2025-05-26,2025-05-28,Standard Class,CUST048,Kiran Patel,Consumer,India,Kolkata,West Bengal,701800,East,PROD018,Technology,Laptop,Laptop Model 17,22771.17,6,0.2,0.0
+ORD0142,2025-04-12,2025-04-16,Standard Class,CUST095,Arun Kumar,Corporate,India,Bengaluru,Karnataka,642895,South,PROD050,Technology,Mouse,Mouse Model 18,48045.74,2,0.0,4804.57
+ORD0143,2025-03-09,2025-03-13,Standard Class,CUST089,Kiran Patel,Consumer,India,Bengaluru,Karnataka,228594,South,PROD018,Technology,Mouse,Mouse Model 3,49820.07,8,0.2,0.0
+ORD0144,2025-02-14,2025-02-21,Standard Class,CUST086,Asha Devi,Home Office,India,Kolkata,West Bengal,168093,East,PROD071,Office Supplies,Paper,Paper Model 18,48394.28,5,0.2,0.0
+ORD0145,2025-03-18,2025-03-21,Standard Class,CUST026,Arun Kumar,Consumer,India,Hyderabad,Telangana,928766,South,PROD064,Technology,Laptop,Laptop Model 1,25683.41,6,0.0,2568.34
+ORD0146,2025-05-22,2025-05-28,Standard Class,CUST009,Vikram Singh,Corporate,India,Delhi,Delhi,851759,North,PROD062,Office Supplies,Binder,Binder Model 17,6923.68,7,0.0,692.37
+ORD0147,2025-04-15,2025-04-21,Standard Class,CUST060,Meena Das,Corporate,India,Hyderabad,Telangana,234568,South,PROD071,Furniture,Chair,Chair Model 19,32295.76,3,0.3,-1614.79
+ORD0148,2025-02-03,2025-02-08,Standard Class,CUST022,Arun Kumar,Corporate,India,Chennai,Tamil Nadu,843788,South,PROD029,Technology,Laptop,Laptop Model 12,26146.06,9,0.2,0.0
+ORD0149,2025-03-14,2025-03-16,Standard Class,CUST017,Vikram Singh,Home Office,India,Kolkata,West Bengal,659392,East,PROD012,Office Supplies,Paper,Paper Model 17,47839.41,3,0.2,0.0
+ORD0150,2025-06-01,2025-06-07,Standard Class,CUST108,John Peter,Consumer,India,Kolkata,West Bengal,965322,East,PROD004,Furniture,Chair,Chair Model 3,31411.72,1,0.2,0.0
+ORD0151,2025-06-14,2025-06-20,Standard Class,CUST064,Meena Das,Corporate,India,Delhi,Delhi,773088,North,PROD039,Office Supplies,Paper,Paper Model 16,21121.05,4,0.0,2112.11
+ORD0152,2025-06-25,2025-06-30,Standard Class,CUST057,Rahul Sharma,Corporate,India,Chennai,Tamil Nadu,587002,South,PROD027,Office Supplies,Binder,Binder Model 11,34586.37,10,0.1,1729.32
+ORD0153,2025-02-06,2025-02-10,Standard Class,CUST052,Arun Kumar,Corporate,India,Kolkata,West Bengal,639995,East,PROD072,Technology,Mouse,Mouse Model 4,49407.16,6,0.2,0.0
+ORD0154,2025-03-03,2025-03-08,Standard Class,CUST007,Vikram Singh,Corporate,India,Mumbai,Maharashtra,745270,West,PROD054,Furniture,Table,Table Model 8,12771.98,3,0.0,1277.2
+ORD0155,2025-03-25,2025-03-31,Standard Class,CUST066,Kiran Patel,Corporate,India,Bengaluru,Karnataka,423528,South,PROD064,Technology,Mouse,Mouse Model 1,38274.51,2,0.3,-1913.73
+ORD0156,2025-04-11,2025-04-17,Standard Class,CUST007,Vikram Singh,Corporate,India,Bengaluru,Karnataka,726543,South,PROD061,Office Supplies,Paper,Paper Model 10,29375.53,9,0.0,2937.55
+ORD0157,2025-01-03,2025-01-05,Standard Class,CUST047,Ravi Kumar,Corporate,India,Hyderabad,Telangana,153642,South,PROD073,Office Supplies,Paper,Paper Model 18,36511.65,4,0.3,-1825.58
+ORD0158,2025-04-03,2025-04-09,Standard Class,CUST106,John Peter,Home Office,India,Mumbai,Maharashtra,740725,West,PROD016,Office Supplies,Paper,Paper Model 5,25460.65,2,0.2,0.0
+ORD0159,2025-04-11,2025-04-15,Standard Class,CUST065,Ravi Kumar,Consumer,India,Bengaluru,Karnataka,140804,South,PROD018,Office Supplies,Binder,Binder Model 11,10353.37,8,0.3,-517.67
+ORD0160,2025-05-13,2025-05-18,Standard Class,CUST021,Rahul Sharma,Home Office,India,Hyderabad,Telangana,875232,South,PROD039,Furniture,Chair,Chair Model 19,46602.75,6,0.2,0.0
+ORD0161,2025-05-10,2025-05-16,Standard Class,CUST105,Ravi Kumar,Corporate,India,Kolkata,West Bengal,447329,East,PROD015,Technology,Mouse,Mouse Model 14,28364.75,10,0.3,-1418.24
+ORD0162,2025-03-20,2025-03-27,Standard Class,CUST093,Ravi Kumar,Home Office,India,Delhi,Delhi,603787,North,PROD022,Technology,Laptop,Laptop Model 17,23992.22,10,0.1,1199.61
+ORD0163,2025-04-08,2025-04-11,Standard Class,CUST025,Ravi Kumar,Corporate,India,Chennai,Tamil Nadu,428930,South,PROD054,Technology,Laptop,Laptop Model 5,28842.23,7,0.0,2884.22
+ORD0164,2025-06-26,2025-06-29,Standard Class,CUST067,Sneha R,Home Office,India,Kolkata,West Bengal,440839,East,PROD062,Office Supplies,Binder,Binder Model 17,36506.4,7,0.1,1825.32
+ORD0165,2025-03-22,2025-03-25,Standard Class,CUST079,Kiran Patel,Consumer,India,Delhi,Delhi,358494,North,PROD036,Office Supplies,Binder,Binder Model 18,18037.21,5,0.2,0.0
+ORD0166,2025-02-27,2025-03-03,Standard Class,CUST062,Asha Devi,Home Office,India,Kolkata,West Bengal,934042,East,PROD036,Office Supplies,Paper,Paper Model 10,35396.92,2,0.2,0.0
+ORD0167,2025-05-27,2025-06-03,Standard Class,CUST038,Ravi Kumar,Corporate,India,Mumbai,Maharashtra,848831,West,PROD011,Technology,Mouse,Mouse Model 12,41009.68,8,0.1,2050.48
+ORD0168,2025-06-17,2025-06-21,Standard Class,CUST120,Meena Das,Home Office,India,Bengaluru,Karnataka,384815,South,PROD018,Technology,Mouse,Mouse Model 4,10502.37,10,0.2,0.0
+ORD0169,2025-05-31,2025-06-03,Standard Class,CUST082,Sneha R,Consumer,India,Kolkata,West Bengal,205065,East,PROD053,Furniture,Chair,Chair Model 11,45306.62,8,0.1,2265.33
+ORD0170,2025-01-26,2025-02-02,Standard Class,CUST053,Kiran Patel,Corporate,India,Delhi,Delhi,782139,North,PROD026,Furniture,Chair,Chair Model 10,48906.58,6,0.1,2445.33
+ORD0171,2025-03-15,2025-03-22,Standard Class,CUST117,Arun Kumar,Corporate,India,Kolkata,West Bengal,978292,East,PROD023,Furniture,Chair,Chair Model 2,28919.6,7,0.0,2891.96
+ORD0172,2025-05-07,2025-05-10,Standard Class,CUST119,Asha Devi,Corporate,India,Chennai,Tamil Nadu,576419,South,PROD070,Technology,Mouse,Mouse Model 17,958.72,8,0.0,95.87
+ORD0173,2025-02-04,2025-02-10,Standard Class,CUST021,Kiran Patel,Home Office,India,Bengaluru,Karnataka,369761,South,PROD024,Office Supplies,Binder,Binder Model 1,40536.29,6,0.2,0.0
+ORD0174,2025-03-17,2025-03-23,Standard Class,CUST106,Rahul Sharma,Home Office,India,Bengaluru,Karnataka,443856,South,PROD012,Technology,Laptop,Laptop Model 13,30742.25,2,0.3,-1537.11
+ORD0175,2025-02-17,2025-02-20,Standard Class,CUST031,Kiran Patel,Corporate,India,Bengaluru,Karnataka,445637,South,PROD039,Office Supplies,Binder,Binder Model 19,838.09,10,0.3,-41.9
+ORD0176,2025-01-03,2025-01-07,Standard Class,CUST060,Vikram Singh,Consumer,India,Kolkata,West Bengal,525110,East,PROD065,Technology,Mouse,Mouse Model 10,12196.98,2,0.0,1219.7
+ORD0177,2025-06-13,2025-06-17,Standard Class,CUST020,Kiran Patel,Home Office,India,Bengaluru,Karnataka,735163,South,PROD048,Office Supplies,Paper,Paper Model 14,47889.35,9,0.3,-2394.47
+ORD0178,2025-05-01,2025-05-07,Standard Class,CUST068,Kiran Patel,Home Office,India,Bengaluru,Karnataka,837952,South,PROD047,Technology,Laptop,Laptop Model 3,34176.93,10,0.0,3417.69
+ORD0179,2025-01-29,2025-01-31,Standard Class,CUST042,Meena Das,Corporate,India,Delhi,Delhi,221886,North,PROD027,Technology,Laptop,Laptop Model 19,27064.68,8,0.1,1353.23
+ORD0180,2025-01-24,2025-01-30,Standard Class,CUST059,John Peter,Consumer,India,Mumbai,Maharashtra,685941,West,PROD060,Office Supplies,Paper,Paper Model 10,7031.24,1,0.3,-351.56
+ORD0181,2025-04-12,2025-04-16,Standard Class,CUST045,Priya Singh,Home Office,India,Delhi,Delhi,163182,North,PROD009,Furniture,Chair,Chair Model 16,4114.96,1,0.3,-205.75
+ORD0182,2025-03-15,2025-03-20,Standard Class,CUST048,Rahul Sharma,Corporate,India,Kolkata,West Bengal,495833,East,PROD049,Furniture,Chair,Chair Model 3,48927.5,9,0.3,-2446.37
+ORD0183,2025-02-04,2025-02-11,Standard Class,CUST068,Arun Kumar,Home Office,India,Bengaluru,Karnataka,333507,South,PROD001,Office Supplies,Paper,Paper Model 1,49645.92,5,0.3,-2482.3
+ORD0184,2025-04-29,2025-05-06,Standard Class,CUST032,Kiran Patel,Corporate,India,Delhi,Delhi,262656,North,PROD036,Technology,Mouse,Mouse Model 7,19274.19,2,0.1,963.71
+ORD0185,2025-01-09,2025-01-16,Standard Class,CUST077,Ravi Kumar,Corporate,India,Bengaluru,Karnataka,726822,South,PROD007,Office Supplies,Paper,Paper Model 8,10701.04,1,0.0,1070.1
+ORD0186,2025-04-13,2025-04-18,Standard Class,CUST030,John Peter,Corporate,India,Chennai,Tamil Nadu,705526,South,PROD077,Furniture,Chair,Chair Model 11,7436.71,4,0.2,0.0
+ORD0187,2025-03-19,2025-03-22,Standard Class,CUST072,John Peter,Home Office,India,Mumbai,Maharashtra,283640,West,PROD055,Technology,Laptop,Laptop Model 18,15374.8,8,0.0,1537.48
+ORD0188,2025-01-13,2025-01-17,Standard Class,CUST053,Arun Kumar,Corporate,India,Delhi,Delhi,494747,North,PROD024,Technology,Mouse,Mouse Model 18,16277.36,8,0.3,-813.87
+ORD0189,2025-03-03,2025-03-06,Standard Class,CUST054,Meena Das,Home Office,India,Mumbai,Maharashtra,240606,West,PROD050,Office Supplies,Paper,Paper Model 8,45779.69,5,0.3,-2288.98
+ORD0190,2025-02-22,2025-02-26,Standard Class,CUST069,Sneha R,Consumer,India,Mumbai,Maharashtra,381502,West,PROD049,Technology,Laptop,Laptop Model 20,42433.1,10,0.0,4243.31
+ORD0191,2025-01-11,2025-01-13,Standard Class,CUST039,Ravi Kumar,Consumer,India,Mumbai,Maharashtra,299254,West,PROD016,Furniture,Chair,Chair Model 16,10840.01,4,0.2,0.0
+ORD0192,2025-06-28,2025-07-04,Standard Class,CUST100,Vikram Singh,Corporate,India,Mumbai,Maharashtra,588899,West,PROD069,Technology,Laptop,Laptop Model 12,45798.76,5,0.2,0.0
+ORD0193,2025-03-08,2025-03-12,Standard Class,CUST098,Asha Devi,Consumer,India,Mumbai,Maharashtra,488712,West,PROD041,Technology,Mouse,Mouse Model 14,5381.11,1,0.3,-269.06
+ORD0194,2025-05-25,2025-05-28,Standard Class,CUST038,Arun Kumar,Consumer,India,Chennai,Tamil Nadu,445888,South,PROD030,Technology,Laptop,Laptop Model 13,13408.32,10,0.3,-670.42
+ORD0195,2025-03-04,2025-03-09,Standard Class,CUST093,Kiran Patel,Corporate,India,Hyderabad,Telangana,276405,South,PROD046,Technology,Mouse,Mouse Model 6,38286.35,3,0.3,-1914.32
+ORD0196,2025-05-20,2025-05-25,Standard Class,CUST105,Ravi Kumar,Consumer,India,Delhi,Delhi,532424,North,PROD018,Furniture,Chair,Chair Model 8,2174.28,2,0.0,217.43
+ORD0197,2025-02-08,2025-02-10,Standard Class,CUST085,Kiran Patel,Consumer,India,Hyderabad,Telangana,106933,South,PROD069,Furniture,Table,Table Model 18,3492.28,7,0.3,-174.61
+ORD0198,2025-01-04,2025-01-06,Standard Class,CUST065,Rahul Sharma,Consumer,India,Delhi,Delhi,212214,North,PROD013,Technology,Mouse,Mouse Model 17,48885.23,3,0.0,4888.52
+ORD0199,2025-03-03,2025-03-06,Standard Class,CUST011,Asha Devi,Corporate,India,Hyderabad,Telangana,581294,South,PROD073,Technology,Mouse,Mouse Model 8,13732.57,4,0.3,-686.63
+ORD0200,2025-03-18,2025-03-25,Standard Class,CUST071,Kiran Patel,Consumer,India,Chennai,Tamil Nadu,767678,South,PROD002,Furniture,Chair,Chair Model 6,20561.28,2,0.3,-1028.06
+ORD0201,2025-05-08,2025-05-13,Standard Class,CUST115,Meena Das,Consumer,India,Delhi,Delhi,340927,North,PROD028,Technology,Mouse,Mouse Model 19,48877.8,8,0.0,4887.78
+ORD0202,2025-03-11,2025-03-13,Standard Class,CUST023,Asha Devi,Consumer,India,Delhi,Delhi,317221,North,PROD076,Furniture,Table,Table Model 5,28393.74,7,0.0,2839.37
+ORD0203,2025-01-20,2025-01-24,Standard Class,CUST087,Meena Das,Corporate,India,Delhi,Delhi,502491,North,PROD018,Furniture,Chair,Chair Model 3,41815.2,9,0.3,-2090.76
+ORD0204,2025-03-30,2025-04-01,Standard Class,CUST078,John Peter,Home Office,India,Bengaluru,Karnataka,515973,South,PROD042,Furniture,Table,Table Model 1,42014.4,5,0.2,0.0
+ORD0205,2025-04-26,2025-05-01,Standard Class,CUST024,John Peter,Home Office,India,Delhi,Delhi,498535,North,PROD011,Furniture,Table,Table Model 20,47086.57,5,0.3,-2354.33
+ORD0206,2025-03-05,2025-03-12,Standard Class,CUST095,Rahul Sharma,Corporate,India,Hyderabad,Telangana,478221,South,PROD014,Furniture,Chair,Chair Model 3,8133.94,1,0.1,406.7
+ORD0207,2025-03-20,2025-03-25,Standard Class,CUST056,Kiran Patel,Home Office,India,Chennai,Tamil Nadu,681687,South,PROD066,Office Supplies,Binder,Binder Model 14,7059.1,2,0.1,352.96
+ORD0208,2025-01-07,2025-01-09,Standard Class,CUST111,Rahul Sharma,Consumer,India,Delhi,Delhi,406024,North,PROD053,Office Supplies,Paper,Paper Model 13,30103.17,2,0.2,0.0
+ORD0209,2025-05-24,2025-05-27,Standard Class,CUST035,Vikram Singh,Corporate,India,Kolkata,West Bengal,617077,East,PROD019,Technology,Laptop,Laptop Model 3,19346.24,3,0.1,967.31
+ORD0210,2025-04-22,2025-04-26,Standard Class,CUST033,Sneha R,Home Office,India,Mumbai,Maharashtra,755395,West,PROD064,Office Supplies,Binder,Binder Model 20,39242.0,10,0.2,0.0
+ORD0211,2025-02-20,2025-02-25,Standard Class,CUST043,John Peter,Corporate,India,Hyderabad,Telangana,943135,South,PROD043,Furniture,Chair,Chair Model 15,834.98,6,0.3,-41.75
+ORD0212,2025-04-21,2025-04-28,Standard Class,CUST062,Asha Devi,Consumer,India,Hyderabad,Telangana,517584,South,PROD041,Technology,Laptop,Laptop Model 10,16372.93,8,0.1,818.65
+ORD0213,2025-05-28,2025-05-31,Standard Class,CUST047,Priya Singh,Home Office,India,Hyderabad,Telangana,309505,South,PROD076,Office Supplies,Binder,Binder Model 18,40916.48,3,0.3,-2045.82
+ORD0214,2025-06-24,2025-06-30,Standard Class,CUST107,Priya Singh,Corporate,India,Kolkata,West Bengal,805668,East,PROD064,Furniture,Table,Table Model 5,10877.6,5,0.2,0.0
+ORD0215,2025-03-03,2025-03-07,Standard Class,CUST010,Kiran Patel,Home Office,India,Kolkata,West Bengal,602514,East,PROD075,Technology,Laptop,Laptop Model 13,21444.83,9,0.3,-1072.24
+ORD0216,2025-05-10,2025-05-17,Standard Class,CUST014,Sneha R,Home Office,India,Hyderabad,Telangana,796982,South,PROD046,Office Supplies,Paper,Paper Model 6,35230.9,10,0.0,3523.09
+ORD0217,2025-01-12,2025-01-18,Standard Class,CUST014,Ravi Kumar,Consumer,India,Hyderabad,Telangana,371306,South,PROD029,Technology,Mouse,Mouse Model 17,48302.98,9,0.3,-2415.15
+ORD0218,2025-05-23,2025-05-29,Standard Class,CUST099,John Peter,Home Office,India,Mumbai,Maharashtra,624776,West,PROD020,Technology,Laptop,Laptop Model 12,19018.92,1,0.3,-950.95
+ORD0219,2025-05-04,2025-05-06,Standard Class,CUST045,Vikram Singh,Corporate,India,Chennai,Tamil Nadu,577450,South,PROD027,Office Supplies,Binder,Binder Model 17,6245.43,8,0.1,312.27
+ORD0220,2025-03-31,2025-04-05,Standard Class,CUST009,Vikram Singh,Consumer,India,Kolkata,West Bengal,949541,East,PROD015,Furniture,Table,Table Model 1,34989.78,6,0.2,0.0
+ORD0221,2025-06-15,2025-06-17,Standard Class,CUST071,Arun Kumar,Corporate,India,Kolkata,West Bengal,687044,East,PROD055,Technology,Laptop,Laptop Model 15,12573.69,4,0.1,628.68
+ORD0222,2025-04-14,2025-04-21,Standard Class,CUST004,John Peter,Consumer,India,Kolkata,West Bengal,571413,East,PROD076,Furniture,Chair,Chair Model 14,33036.74,7,0.3,-1651.84
+ORD0223,2025-01-02,2025-01-09,Standard Class,CUST074,Priya Singh,Home Office,India,Hyderabad,Telangana,296041,South,PROD047,Furniture,Chair,Chair Model 11,37740.11,4,0.0,3774.01
+ORD0224,2025-04-28,2025-04-30,Standard Class,CUST077,Rahul Sharma,Home Office,India,Delhi,Delhi,511612,North,PROD076,Office Supplies,Binder,Binder Model 4,48312.86,6,0.2,0.0
+ORD0225,2025-04-01,2025-04-06,Standard Class,CUST118,John Peter,Home Office,India,Kolkata,West Bengal,188868,East,PROD018,Technology,Laptop,Laptop Model 11,35446.42,2,0.2,0.0
+ORD0226,2025-03-03,2025-03-07,Standard Class,CUST054,John Peter,Consumer,India,Hyderabad,Telangana,702727,South,PROD050,Furniture,Chair,Chair Model 14,34825.11,3,0.3,-1741.26
+ORD0227,2025-05-05,2025-05-12,Standard Class,CUST018,Arun Kumar,Corporate,India,Delhi,Delhi,982885,North,PROD058,Technology,Laptop,Laptop Model 20,8759.84,1,0.2,0.0
+ORD0228,2025-04-02,2025-04-04,Standard Class,CUST053,Kiran Patel,Corporate,India,Bengaluru,Karnataka,844638,South,PROD057,Office Supplies,Paper,Paper Model 16,40853.19,3,0.3,-2042.66
+ORD0229,2025-01-22,2025-01-28,Standard Class,CUST069,Vikram Singh,Consumer,India,Hyderabad,Telangana,918665,South,PROD059,Furniture,Chair,Chair Model 19,2118.41,8,0.1,105.92
+ORD0230,2025-05-21,2025-05-27,Standard Class,CUST070,Ravi Kumar,Home Office,India,Hyderabad,Telangana,562806,South,PROD070,Furniture,Chair,Chair Model 7,38868.09,7,0.2,0.0
+ORD0231,2025-01-27,2025-02-03,Standard Class,CUST058,Vikram Singh,Corporate,India,Hyderabad,Telangana,956401,South,PROD012,Technology,Laptop,Laptop Model 15,43803.09,2,0.0,4380.31
+ORD0232,2025-03-02,2025-03-05,Standard Class,CUST022,John Peter,Consumer,India,Kolkata,West Bengal,922974,East,PROD027,Technology,Mouse,Mouse Model 7,30707.96,1,0.3,-1535.4
+ORD0233,2025-05-26,2025-05-30,Standard Class,CUST091,Vikram Singh,Corporate,India,Delhi,Delhi,700556,North,PROD035,Technology,Mouse,Mouse Model 17,27169.04,2,0.2,0.0
+ORD0234,2025-02-04,2025-02-09,Standard Class,CUST032,Arun Kumar,Home Office,India,Kolkata,West Bengal,437742,East,PROD032,Furniture,Table,Table Model 13,6780.96,8,0.1,339.05
+ORD0235,2025-02-06,2025-02-12,Standard Class,CUST010,Priya Singh,Corporate,India,Kolkata,West Bengal,640659,East,PROD036,Technology,Mouse,Mouse Model 12,21004.14,8,0.3,-1050.21
+ORD0236,2025-05-05,2025-05-09,Standard Class,CUST082,Asha Devi,Consumer,India,Kolkata,West Bengal,934328,East,PROD069,Technology,Laptop,Laptop Model 13,5110.51,4,0.3,-255.53
+ORD0237,2025-04-20,2025-04-23,Standard Class,CUST071,John Peter,Consumer,India,Hyderabad,Telangana,693643,South,PROD063,Office Supplies,Binder,Binder Model 11,41503.01,1,0.2,0.0
+ORD0238,2025-01-12,2025-01-14,Standard Class,CUST057,Kiran Patel,Consumer,India,Chennai,Tamil Nadu,548580,South,PROD026,Technology,Mouse,Mouse Model 5,6649.74,5,0.1,332.49
+ORD0239,2025-02-10,2025-02-14,Standard Class,CUST007,Rahul Sharma,Home Office,India,Hyderabad,Telangana,420349,South,PROD030,Furniture,Table,Table Model 14,4579.82,2,0.1,228.99
+ORD0240,2025-06-30,2025-07-02,Standard Class,CUST067,Kiran Patel,Consumer,India,Mumbai,Maharashtra,108454,West,PROD044,Furniture,Chair,Chair Model 4,4357.97,7,0.1,217.9
+ORD0241,2025-06-27,2025-06-30,Standard Class,CUST014,Asha Devi,Corporate,India,Bengaluru,Karnataka,413791,South,PROD018,Office Supplies,Paper,Paper Model 13,19461.96,3,0.0,1946.2
+ORD0242,2025-06-14,2025-06-21,Standard Class,CUST057,Asha Devi,Home Office,India,Delhi,Delhi,323404,North,PROD020,Furniture,Chair,Chair Model 14,28382.92,10,0.1,1419.15
+ORD0243,2025-06-25,2025-06-30,Standard Class,CUST076,Rahul Sharma,Corporate,India,Chennai,Tamil Nadu,550246,South,PROD041,Furniture,Chair,Chair Model 5,7430.65,4,0.0,743.07
+ORD0244,2025-03-12,2025-03-19,Standard Class,CUST100,Ravi Kumar,Home Office,India,Delhi,Delhi,416302,North,PROD027,Furniture,Chair,Chair Model 17,30249.45,10,0.2,0.0
+ORD0245,2025-05-11,2025-05-14,Standard Class,CUST064,Rahul Sharma,Consumer,India,Hyderabad,Telangana,352792,South,PROD064,Technology,Mouse,Mouse Model 20,32485.4,2,0.1,1624.27
+ORD0246,2025-05-16,2025-05-18,Standard Class,CUST047,Meena Das,Home Office,India,Bengaluru,Karnataka,281162,South,PROD061,Office Supplies,Binder,Binder Model 3,19648.49,1,0.3,-982.42
+ORD0247,2025-05-31,2025-06-02,Standard Class,CUST102,Rahul Sharma,Home Office,India,Bengaluru,Karnataka,400404,South,PROD065,Furniture,Table,Table Model 14,2471.43,7,0.0,247.14
+ORD0248,2025-06-29,2025-07-04,Standard Class,CUST066,Sneha R,Consumer,India,Hyderabad,Telangana,662445,South,PROD042,Furniture,Chair,Chair Model 13,4638.06,10,0.0,463.81
+ORD0249,2025-06-12,2025-06-19,Standard Class,CUST008,Sneha R,Consumer,India,Hyderabad,Telangana,555589,South,PROD015,Technology,Laptop,Laptop Model 15,35084.46,10,0.1,1754.22
+ORD0250,2025-06-05,2025-06-07,Standard Class,CUST090,Ravi Kumar,Consumer,India,Chennai,Tamil Nadu,620526,South,PROD045,Office Supplies,Paper,Paper Model 17,1126.92,9,0.1,56.35
+ORD0251,2025-03-08,2025-03-11,Standard Class,CUST094,Priya Singh,Consumer,India,Kolkata,West Bengal,451284,East,PROD055,Office Supplies,Paper,Paper Model 9,39165.64,9,0.2,0.0
+ORD0252,2025-01-17,2025-01-21,Standard Class,CUST008,Kiran Patel,Home Office,India,Mumbai,Maharashtra,274987,West,PROD048,Technology,Laptop,Laptop Model 6,23032.29,5,0.2,0.0
+ORD0253,2025-01-27,2025-02-02,Standard Class,CUST006,Ravi Kumar,Consumer,India,Bengaluru,Karnataka,148215,South,PROD061,Technology,Laptop,Laptop Model 12,37168.61,7,0.0,3716.86
+ORD0254,2025-02-08,2025-02-11,Standard Class,CUST118,Asha Devi,Corporate,India,Bengaluru,Karnataka,966120,South,PROD010,Furniture,Table,Table Model 19,16429.2,6,0.3,-821.46
+ORD0255,2025-01-31,2025-02-06,Standard Class,CUST052,Priya Singh,Corporate,India,Bengaluru,Karnataka,396020,South,PROD040,Technology,Laptop,Laptop Model 11,11547.66,2,0.0,1154.77
+ORD0256,2025-05-22,2025-05-27,Standard Class,CUST095,John Peter,Consumer,India,Bengaluru,Karnataka,586462,South,PROD048,Furniture,Table,Table Model 19,14933.96,8,0.2,0.0
+ORD0257,2025-02-20,2025-02-27,Standard Class,CUST004,Sneha R,Home Office,India,Bengaluru,Karnataka,463251,South,PROD002,Technology,Laptop,Laptop Model 11,815.71,1,0.3,-40.79
+ORD0258,2025-06-18,2025-06-23,Standard Class,CUST054,Kiran Patel,Consumer,India,Chennai,Tamil Nadu,249289,South,PROD036,Technology,Mouse,Mouse Model 3,10657.12,1,0.1,532.86
+ORD0259,2025-03-01,2025-03-07,Standard Class,CUST075,Priya Singh,Home Office,India,Mumbai,Maharashtra,239999,West,PROD051,Office Supplies,Binder,Binder Model 3,48740.46,10,0.0,4874.05
+ORD0260,2025-05-26,2025-05-28,Standard Class,CUST119,Rahul Sharma,Home Office,India,Bengaluru,Karnataka,972310,South,PROD042,Office Supplies,Paper,Paper Model 11,14937.96,8,0.2,0.0
+ORD0261,2025-03-11,2025-03-14,Standard Class,CUST020,Priya Singh,Consumer,India,Bengaluru,Karnataka,571404,South,PROD060,Furniture,Chair,Chair Model 11,39106.88,7,0.0,3910.69
+ORD0262,2025-01-31,2025-02-06,Standard Class,CUST110,Priya Singh,Consumer,India,Mumbai,Maharashtra,265271,West,PROD039,Office Supplies,Paper,Paper Model 20,15761.23,1,0.2,0.0
+ORD0263,2025-02-25,2025-03-01,Standard Class,CUST051,Meena Das,Consumer,India,Kolkata,West Bengal,810078,East,PROD039,Furniture,Chair,Chair Model 9,12786.83,3,0.2,0.0
+ORD0264,2025-01-08,2025-01-13,Standard Class,CUST016,Ravi Kumar,Consumer,India,Chennai,Tamil Nadu,970708,South,PROD029,Office Supplies,Paper,Paper Model 5,23371.14,4,0.1,1168.56
+ORD0265,2025-04-13,2025-04-17,Standard Class,CUST003,Priya Singh,Consumer,India,Delhi,Delhi,777366,North,PROD057,Technology,Laptop,Laptop Model 5,29512.88,2,0.0,2951.29
+ORD0266,2025-03-26,2025-03-28,Standard Class,CUST106,Rahul Sharma,Corporate,India,Chennai,Tamil Nadu,130914,South,PROD049,Furniture,Table,Table Model 14,8815.47,3,0.3,-440.77
+ORD0267,2025-04-01,2025-04-04,Standard Class,CUST005,John Peter,Home Office,India,Hyderabad,Telangana,746947,South,PROD032,Furniture,Table,Table Model 10,22577.57,8,0.1,1128.88
+ORD0268,2025-04-16,2025-04-22,Standard Class,CUST054,Sneha R,Home Office,India,Chennai,Tamil Nadu,935922,South,PROD068,Office Supplies,Paper,Paper Model 8,14348.91,9,0.1,717.45
+ORD0269,2025-01-05,2025-01-10,Standard Class,CUST045,John Peter,Home Office,India,Mumbai,Maharashtra,437226,West,PROD050,Technology,Mouse,Mouse Model 9,27453.63,3,0.3,-1372.68
+ORD0270,2025-01-07,2025-01-11,Standard Class,CUST008,Kiran Patel,Home Office,India,Chennai,Tamil Nadu,474795,South,PROD075,Technology,Laptop,Laptop Model 8,44840.36,3,0.2,0.0
+ORD0271,2025-01-26,2025-01-29,Standard Class,CUST098,Sneha R,Home Office,India,Hyderabad,Telangana,987624,South,PROD050,Technology,Laptop,Laptop Model 12,26917.63,3,0.0,2691.76
+ORD0272,2025-02-15,2025-02-18,Standard Class,CUST091,Asha Devi,Home Office,India,Kolkata,West Bengal,690984,East,PROD019,Technology,Mouse,Mouse Model 19,35032.51,4,0.0,3503.25
+ORD0273,2025-05-07,2025-05-13,Standard Class,CUST030,John Peter,Consumer,India,Mumbai,Maharashtra,120896,West,PROD068,Office Supplies,Paper,Paper Model 16,2379.21,1,0.0,237.92
+ORD0274,2025-03-26,2025-04-01,Standard Class,CUST008,Ravi Kumar,Consumer,India,Hyderabad,Telangana,715104,South,PROD019,Furniture,Chair,Chair Model 4,35988.41,9,0.2,0.0
+ORD0275,2025-04-04,2025-04-06,Standard Class,CUST042,Arun Kumar,Consumer,India,Delhi,Delhi,867926,North,PROD056,Office Supplies,Binder,Binder Model 16,5501.09,6,0.2,0.0
+ORD0276,2025-02-14,2025-02-21,Standard Class,CUST049,Vikram Singh,Home Office,India,Bengaluru,Karnataka,821942,South,PROD038,Technology,Mouse,Mouse Model 5,33443.82,3,0.1,1672.19
+ORD0277,2025-01-01,2025-01-08,Standard Class,CUST118,John Peter,Consumer,India,Delhi,Delhi,770718,North,PROD073,Technology,Mouse,Mouse Model 4,2102.95,8,0.2,0.0
+ORD0278,2025-02-06,2025-02-10,Standard Class,CUST022,Priya Singh,Home Office,India,Bengaluru,Karnataka,802571,South,PROD043,Technology,Laptop,Laptop Model 15,17667.1,1,0.2,0.0
+ORD0279,2025-03-09,2025-03-12,Standard Class,CUST093,Ravi Kumar,Consumer,India,Hyderabad,Telangana,504684,South,PROD057,Furniture,Chair,Chair Model 14,13204.57,3,0.0,1320.46
+ORD0280,2025-04-16,2025-04-21,Standard Class,CUST101,John Peter,Home Office,India,Delhi,Delhi,895075,North,PROD029,Office Supplies,Binder,Binder Model 6,19079.7,8,0.3,-953.98
+ORD0281,2025-01-19,2025-01-21,Standard Class,CUST010,Asha Devi,Consumer,India,Hyderabad,Telangana,493696,South,PROD021,Office Supplies,Paper,Paper Model 3,13425.82,9,0.0,1342.58
+ORD0282,2025-01-24,2025-01-28,Standard Class,CUST078,Rahul Sharma,Consumer,India,Kolkata,West Bengal,156157,East,PROD013,Technology,Mouse,Mouse Model 11,2034.16,4,0.1,101.71
+ORD0283,2025-02-18,2025-02-23,Standard Class,CUST013,Ravi Kumar,Corporate,India,Kolkata,West Bengal,699544,East,PROD071,Technology,Mouse,Mouse Model 16,14435.39,3,0.1,721.77
+ORD0284,2025-01-14,2025-01-18,Standard Class,CUST026,Priya Singh,Consumer,India,Chennai,Tamil Nadu,317005,South,PROD022,Furniture,Table,Table Model 10,15080.2,2,0.3,-754.01
+ORD0285,2025-05-02,2025-05-04,Standard Class,CUST012,Meena Das,Corporate,India,Mumbai,Maharashtra,293862,West,PROD048,Office Supplies,Binder,Binder Model 13,24710.29,6,0.2,0.0
+ORD0286,2025-02-17,2025-02-22,Standard Class,CUST108,Vikram Singh,Home Office,India,Mumbai,Maharashtra,164633,West,PROD020,Furniture,Table,Table Model 4,23520.37,2,0.1,1176.02
+ORD0287,2025-06-21,2025-06-25,Standard Class,CUST108,Rahul Sharma,Home Office,India,Delhi,Delhi,538967,North,PROD069,Technology,Mouse,Mouse Model 16,11761.88,10,0.0,1176.19
+ORD0288,2025-03-02,2025-03-07,Standard Class,CUST065,John Peter,Home Office,India,Mumbai,Maharashtra,939333,West,PROD074,Office Supplies,Paper,Paper Model 20,45187.47,3,0.0,4518.75
+ORD0289,2025-01-31,2025-02-05,Standard Class,CUST006,Rahul Sharma,Consumer,India,Bengaluru,Karnataka,816308,South,PROD056,Furniture,Chair,Chair Model 7,40518.81,3,0.1,2025.94
+ORD0290,2025-06-02,2025-06-06,Standard Class,CUST071,Asha Devi,Corporate,India,Chennai,Tamil Nadu,644932,South,PROD059,Office Supplies,Paper,Paper Model 1,19710.91,10,0.3,-985.55
+ORD0291,2025-05-31,2025-06-06,Standard Class,CUST119,Priya Singh,Home Office,India,Mumbai,Maharashtra,917411,West,PROD013,Office Supplies,Paper,Paper Model 10,7907.29,9,0.0,790.73
+ORD0292,2025-03-30,2025-04-04,Standard Class,CUST005,Arun Kumar,Corporate,India,Kolkata,West Bengal,522548,East,PROD019,Office Supplies,Binder,Binder Model 20,24536.45,10,0.3,-1226.82
+ORD0293,2025-06-24,2025-07-01,Standard Class,CUST089,Sneha R,Consumer,India,Mumbai,Maharashtra,881975,West,PROD061,Office Supplies,Paper,Paper Model 9,44533.92,6,0.2,0.0
+ORD0294,2025-01-06,2025-01-10,Standard Class,CUST112,Sneha R,Consumer,India,Hyderabad,Telangana,415076,South,PROD057,Office Supplies,Binder,Binder Model 11,42220.91,5,0.0,4222.09
+ORD0295,2025-04-17,2025-04-23,Standard Class,CUST095,Kiran Patel,Home Office,India,Bengaluru,Karnataka,492073,South,PROD008,Technology,Laptop,Laptop Model 17,22364.97,3,0.3,-1118.25
+ORD0296,2025-01-17,2025-01-21,Standard Class,CUST023,Sneha R,Consumer,India,Bengaluru,Karnataka,977633,South,PROD008,Technology,Mouse,Mouse Model 8,39135.56,1,0.0,3913.56
+ORD0297,2025-04-27,2025-04-29,Standard Class,CUST065,Rahul Sharma,Home Office,India,Hyderabad,Telangana,229890,South,PROD004,Office Supplies,Paper,Paper Model 8,18733.42,6,0.3,-936.67
+ORD0298,2025-05-06,2025-05-12,Standard Class,CUST045,Arun Kumar,Corporate,India,Mumbai,Maharashtra,885342,West,PROD012,Office Supplies,Paper,Paper Model 10,29550.57,1,0.2,0.0
+ORD0299,2025-04-09,2025-04-11,Standard Class,CUST035,Rahul Sharma,Home Office,India,Bengaluru,Karnataka,121026,South,PROD002,Furniture,Chair,Chair Model 16,32545.3,3,0.1,1627.27
+ORD0300,2025-06-15,2025-06-18,Standard Class,CUST092,Vikram Singh,Corporate,India,Bengaluru,Karnataka,494763,South,PROD045,Technology,Laptop,Laptop Model 15,12993.33,5,0.2,0.0
+ORD0301,2025-02-25,2025-03-02,Standard Class,CUST072,John Peter,Home Office,India,Delhi,Delhi,396408,North,PROD039,Office Supplies,Binder,Binder Model 4,5564.45,8,0.2,0.0
+ORD0302,2025-01-17,2025-01-21,Standard Class,CUST025,Arun Kumar,Home Office,India,Hyderabad,Telangana,902658,South,PROD031,Office Supplies,Binder,Binder Model 2,13426.77,10,0.2,0.0
+ORD0303,2025-04-14,2025-04-21,Standard Class,CUST038,Vikram Singh,Corporate,India,Kolkata,West Bengal,524252,East,PROD050,Office Supplies,Paper,Paper Model 2,1760.04,10,0.3,-88.0
+ORD0304,2025-05-27,2025-05-30,Standard Class,CUST117,Asha Devi,Home Office,India,Kolkata,West Bengal,414777,East,PROD022,Office Supplies,Paper,Paper Model 18,26964.44,3,0.3,-1348.22
+ORD0305,2025-03-17,2025-03-19,Standard Class,CUST088,Asha Devi,Home Office,India,Kolkata,West Bengal,193637,East,PROD029,Office Supplies,Paper,Paper Model 12,13303.27,4,0.1,665.16
+ORD0306,2025-03-20,2025-03-25,Standard Class,CUST109,Priya Singh,Corporate,India,Hyderabad,Telangana,156284,South,PROD075,Office Supplies,Binder,Binder Model 19,29485.75,10,0.3,-1474.29
+ORD0307,2025-01-19,2025-01-24,Standard Class,CUST053,Ravi Kumar,Consumer,India,Kolkata,West Bengal,244037,East,PROD026,Furniture,Chair,Chair Model 11,19392.63,7,0.2,0.0
+ORD0308,2025-05-26,2025-05-31,Standard Class,CUST063,Asha Devi,Home Office,India,Kolkata,West Bengal,285413,East,PROD041,Furniture,Table,Table Model 2,9427.66,1,0.0,942.77
+ORD0309,2025-04-26,2025-04-30,Standard Class,CUST101,Priya Singh,Consumer,India,Delhi,Delhi,744328,North,PROD056,Furniture,Chair,Chair Model 14,38341.94,7,0.3,-1917.1
+ORD0310,2025-04-20,2025-04-25,Standard Class,CUST002,Asha Devi,Home Office,India,Chennai,Tamil Nadu,299834,South,PROD003,Office Supplies,Paper,Paper Model 1,26922.24,4,0.2,0.0
+ORD0311,2025-02-27,2025-03-06,Standard Class,CUST022,Priya Singh,Consumer,India,Bengaluru,Karnataka,412687,South,PROD038,Office Supplies,Binder,Binder Model 15,5584.06,9,0.2,0.0
+ORD0312,2025-06-02,2025-06-08,Standard Class,CUST116,Kiran Patel,Corporate,India,Kolkata,West Bengal,886553,East,PROD025,Office Supplies,Binder,Binder Model 6,49775.88,7,0.2,0.0
+ORD0313,2025-01-05,2025-01-08,Standard Class,CUST016,Asha Devi,Home Office,India,Bengaluru,Karnataka,782141,South,PROD005,Furniture,Chair,Chair Model 13,36836.79,5,0.1,1841.84
+ORD0314,2025-05-17,2025-05-23,Standard Class,CUST007,Priya Singh,Corporate,India,Kolkata,West Bengal,565897,East,PROD049,Furniture,Chair,Chair Model 4,5851.62,9,0.0,585.16
+ORD0315,2025-03-06,2025-03-11,Standard Class,CUST039,Rahul Sharma,Home Office,India,Bengaluru,Karnataka,205885,South,PROD067,Technology,Laptop,Laptop Model 9,34912.01,10,0.0,3491.2
+ORD0316,2025-06-05,2025-06-12,Standard Class,CUST037,Priya Singh,Consumer,India,Chennai,Tamil Nadu,621917,South,PROD026,Furniture,Table,Table Model 20,25823.45,4,0.0,2582.35
+ORD0317,2025-03-09,2025-03-15,Standard Class,CUST006,Meena Das,Corporate,India,Kolkata,West Bengal,317782,East,PROD062,Furniture,Table,Table Model 11,20782.93,4,0.1,1039.15
+ORD0318,2025-01-01,2025-01-03,Standard Class,CUST020,Priya Singh,Home Office,India,Chennai,Tamil Nadu,178693,South,PROD013,Technology,Laptop,Laptop Model 9,41843.99,4,0.3,-2092.2
+ORD0319,2025-04-27,2025-05-01,Standard Class,CUST112,Ravi Kumar,Corporate,India,Chennai,Tamil Nadu,477712,South,PROD041,Office Supplies,Binder,Binder Model 14,5440.54,2,0.1,272.03
+ORD0320,2025-01-25,2025-01-27,Standard Class,CUST046,Kiran Patel,Home Office,India,Kolkata,West Bengal,381342,East,PROD012,Furniture,Chair,Chair Model 12,32536.33,6,0.2,0.0
+ORD0321,2025-02-16,2025-02-18,Standard Class,CUST089,Kiran Patel,Corporate,India,Mumbai,Maharashtra,780364,West,PROD022,Office Supplies,Binder,Binder Model 4,13955.74,3,0.3,-697.79
+ORD0322,2025-06-28,2025-07-05,Standard Class,CUST103,John Peter,Home Office,India,Chennai,Tamil Nadu,559447,South,PROD024,Furniture,Chair,Chair Model 20,21093.37,7,0.3,-1054.67
+ORD0323,2025-04-02,2025-04-08,Standard Class,CUST114,Rahul Sharma,Corporate,India,Mumbai,Maharashtra,148205,West,PROD009,Furniture,Chair,Chair Model 9,46059.7,6,0.0,4605.97
+ORD0324,2025-01-04,2025-01-11,Standard Class,CUST056,Sneha R,Corporate,India,Kolkata,West Bengal,462544,East,PROD050,Technology,Laptop,Laptop Model 5,43720.61,9,0.0,4372.06
+ORD0325,2025-06-06,2025-06-08,Standard Class,CUST112,Arun Kumar,Consumer,India,Delhi,Delhi,887931,North,PROD063,Furniture,Chair,Chair Model 11,42517.86,4,0.3,-2125.89
+ORD0326,2025-03-26,2025-03-30,Standard Class,CUST105,Sneha R,Consumer,India,Delhi,Delhi,581395,North,PROD057,Furniture,Chair,Chair Model 19,32344.21,8,0.3,-1617.21
+ORD0327,2025-01-23,2025-01-28,Standard Class,CUST014,Rahul Sharma,Corporate,India,Chennai,Tamil Nadu,137572,South,PROD072,Office Supplies,Binder,Binder Model 18,49043.2,1,0.0,4904.32
+ORD0328,2025-01-24,2025-01-30,Standard Class,CUST044,Asha Devi,Consumer,India,Delhi,Delhi,956255,North,PROD029,Technology,Mouse,Mouse Model 15,28335.46,6,0.3,-1416.77
+ORD0329,2025-05-24,2025-05-30,Standard Class,CUST015,Priya Singh,Home Office,India,Kolkata,West Bengal,332518,East,PROD001,Technology,Mouse,Mouse Model 11,33029.78,6,0.3,-1651.49
+ORD0330,2025-06-12,2025-06-16,Standard Class,CUST064,Arun Kumar,Home Office,India,Kolkata,West Bengal,878579,East,PROD053,Technology,Mouse,Mouse Model 4,5762.95,5,0.1,288.15
+ORD0331,2025-06-06,2025-06-09,Standard Class,CUST092,Asha Devi,Consumer,India,Mumbai,Maharashtra,893928,West,PROD054,Furniture,Chair,Chair Model 2,11171.68,10,0.1,558.58
+ORD0332,2025-02-01,2025-02-06,Standard Class,CUST071,Rahul Sharma,Home Office,India,Mumbai,Maharashtra,606390,West,PROD066,Office Supplies,Paper,Paper Model 6,714.71,10,0.0,71.47
+ORD0333,2025-02-14,2025-02-21,Standard Class,CUST065,Rahul Sharma,Corporate,India,Mumbai,Maharashtra,738576,West,PROD032,Furniture,Chair,Chair Model 9,33047.33,7,0.2,0.0
+ORD0334,2025-03-29,2025-04-02,Standard Class,CUST108,Meena Das,Corporate,India,Bengaluru,Karnataka,846454,South,PROD071,Office Supplies,Paper,Paper Model 7,20930.9,4,0.2,0.0
+ORD0335,2025-02-23,2025-03-01,Standard Class,CUST091,Arun Kumar,Home Office,India,Kolkata,West Bengal,668843,East,PROD042,Technology,Mouse,Mouse Model 4,17592.03,6,0.1,879.6
+ORD0336,2025-05-24,2025-05-29,Standard Class,CUST113,Rahul Sharma,Consumer,India,Kolkata,West Bengal,648122,East,PROD014,Technology,Mouse,Mouse Model 1,37519.5,7,0.2,0.0
+ORD0337,2025-02-07,2025-02-09,Standard Class,CUST037,Vikram Singh,Consumer,India,Bengaluru,Karnataka,980155,South,PROD008,Technology,Laptop,Laptop Model 10,13715.42,4,0.1,685.77
+ORD0338,2025-05-19,2025-05-21,Standard Class,CUST096,Meena Das,Corporate,India,Chennai,Tamil Nadu,349136,South,PROD066,Office Supplies,Binder,Binder Model 10,30997.39,1,0.1,1549.87
+ORD0339,2025-04-08,2025-04-13,Standard Class,CUST026,John Peter,Corporate,India,Delhi,Delhi,970300,North,PROD029,Office Supplies,Binder,Binder Model 12,3163.21,10,0.2,0.0
+ORD0340,2025-05-20,2025-05-27,Standard Class,CUST058,Arun Kumar,Home Office,India,Kolkata,West Bengal,178086,East,PROD024,Technology,Laptop,Laptop Model 6,48232.35,9,0.2,0.0
+ORD0341,2025-01-31,2025-02-05,Standard Class,CUST021,John Peter,Corporate,India,Hyderabad,Telangana,105919,South,PROD043,Furniture,Table,Table Model 15,28051.63,3,0.1,1402.58
+ORD0342,2025-01-11,2025-01-14,Standard Class,CUST063,John Peter,Home Office,India,Kolkata,West Bengal,475479,East,PROD010,Office Supplies,Paper,Paper Model 11,30972.63,9,0.2,0.0
+ORD0343,2025-02-26,2025-03-01,Standard Class,CUST012,Asha Devi,Consumer,India,Delhi,Delhi,323717,North,PROD043,Technology,Laptop,Laptop Model 11,8388.84,6,0.3,-419.44
+ORD0344,2025-03-17,2025-03-20,Standard Class,CUST015,Asha Devi,Corporate,India,Delhi,Delhi,352023,North,PROD079,Technology,Mouse,Mouse Model 20,41272.58,4,0.0,4127.26
+ORD0345,2025-01-11,2025-01-18,Standard Class,CUST004,Meena Das,Corporate,India,Chennai,Tamil Nadu,639292,South,PROD066,Office Supplies,Binder,Binder Model 15,19600.86,8,0.2,0.0
+ORD0346,2025-01-12,2025-01-16,Standard Class,CUST022,Meena Das,Home Office,India,Hyderabad,Telangana,107686,South,PROD009,Technology,Laptop,Laptop Model 7,25937.79,4,0.0,2593.78
+ORD0347,2025-06-25,2025-06-30,Standard Class,CUST083,Priya Singh,Home Office,India,Delhi,Delhi,819368,North,PROD020,Furniture,Chair,Chair Model 1,41523.06,8,0.3,-2076.15
+ORD0348,2025-03-26,2025-03-28,Standard Class,CUST072,Priya Singh,Home Office,India,Chennai,Tamil Nadu,961530,South,PROD030,Furniture,Chair,Chair Model 9,9310.61,7,0.2,0.0
+ORD0349,2025-04-10,2025-04-15,Standard Class,CUST087,Priya Singh,Home Office,India,Mumbai,Maharashtra,106185,West,PROD080,Technology,Mouse,Mouse Model 3,16162.01,10,0.3,-808.1
+ORD0350,2025-01-12,2025-01-19,Standard Class,CUST078,Priya Singh,Corporate,India,Delhi,Delhi,902448,North,PROD057,Furniture,Table,Table Model 13,5753.71,7,0.2,0.0
+ORD0351,2025-06-19,2025-06-21,Standard Class,CUST102,Meena Das,Corporate,India,Delhi,Delhi,764845,North,PROD019,Office Supplies,Paper,Paper Model 10,11383.35,6,0.3,-569.17
+ORD0352,2025-01-03,2025-01-09,Standard Class,CUST069,Meena Das,Consumer,India,Chennai,Tamil Nadu,419491,South,PROD027,Technology,Laptop,Laptop Model 12,2567.77,4,0.3,-128.39
+ORD0353,2025-04-16,2025-04-23,Standard Class,CUST025,Priya Singh,Consumer,India,Bengaluru,Karnataka,803571,South,PROD073,Technology,Laptop,Laptop Model 2,9607.64,9,0.2,0.0
+ORD0354,2025-04-29,2025-05-06,Standard Class,CUST013,Sneha R,Home Office,India,Hyderabad,Telangana,708798,South,PROD063,Technology,Laptop,Laptop Model 11,33748.42,6,0.2,0.0
+ORD0355,2025-02-02,2025-02-09,Standard Class,CUST116,Sneha R,Corporate,India,Chennai,Tamil Nadu,609462,South,PROD058,Technology,Laptop,Laptop Model 11,14614.29,10,0.0,1461.43
+ORD0356,2025-06-18,2025-06-22,Standard Class,CUST055,Arun Kumar,Consumer,India,Delhi,Delhi,428429,North,PROD032,Technology,Laptop,Laptop Model 8,28559.66,7,0.2,0.0
+ORD0357,2025-03-12,2025-03-16,Standard Class,CUST100,Vikram Singh,Corporate,India,Mumbai,Maharashtra,678469,West,PROD014,Furniture,Table,Table Model 6,23410.99,10,0.2,0.0
+ORD0358,2025-01-21,2025-01-25,Standard Class,CUST094,Priya Singh,Consumer,India,Hyderabad,Telangana,990856,South,PROD065,Furniture,Chair,Chair Model 1,36810.46,10,0.0,3681.05
+ORD0359,2025-05-29,2025-06-03,Standard Class,CUST084,Arun Kumar,Corporate,India,Chennai,Tamil Nadu,511564,South,PROD029,Technology,Laptop,Laptop Model 19,27803.9,5,0.3,-1390.19
+ORD0360,2025-02-04,2025-02-09,Standard Class,CUST085,Sneha R,Home Office,India,Mumbai,Maharashtra,817395,West,PROD022,Technology,Laptop,Laptop Model 17,18511.35,3,0.0,1851.13
+ORD0361,2025-04-25,2025-04-28,Standard Class,CUST006,Sneha R,Corporate,India,Kolkata,West Bengal,343007,East,PROD009,Furniture,Chair,Chair Model 9,36734.22,6,0.2,0.0
+ORD0362,2025-03-01,2025-03-03,Standard Class,CUST050,Kiran Patel,Corporate,India,Delhi,Delhi,148693,North,PROD006,Technology,Laptop,Laptop Model 11,45432.44,2,0.2,0.0
+ORD0363,2025-06-30,2025-07-06,Standard Class,CUST049,Rahul Sharma,Corporate,India,Kolkata,West Bengal,716225,East,PROD010,Technology,Mouse,Mouse Model 17,13534.15,5,0.1,676.71
+ORD0364,2025-04-07,2025-04-10,Standard Class,CUST063,Kiran Patel,Home Office,India,Hyderabad,Telangana,106918,South,PROD065,Technology,Mouse,Mouse Model 5,40953.22,8,0.2,0.0
+ORD0365,2025-02-12,2025-02-15,Standard Class,CUST047,John Peter,Home Office,India,Bengaluru,Karnataka,956639,South,PROD016,Furniture,Table,Table Model 8,7936.9,7,0.1,396.85
+ORD0366,2025-03-26,2025-04-02,Standard Class,CUST076,Arun Kumar,Home Office,India,Kolkata,West Bengal,973846,East,PROD053,Furniture,Table,Table Model 1,24201.32,4,0.1,1210.07
+ORD0367,2025-01-12,2025-01-15,Standard Class,CUST115,John Peter,Consumer,India,Bengaluru,Karnataka,158627,South,PROD022,Technology,Laptop,Laptop Model 9,31662.25,3,0.0,3166.23
+ORD0368,2025-05-13,2025-05-18,Standard Class,CUST011,Sneha R,Corporate,India,Kolkata,West Bengal,735988,East,PROD061,Technology,Laptop,Laptop Model 16,36534.73,3,0.2,0.0
+ORD0369,2025-02-26,2025-03-03,Standard Class,CUST080,Meena Das,Corporate,India,Delhi,Delhi,275868,North,PROD044,Technology,Laptop,Laptop Model 15,41112.43,10,0.1,2055.62
+ORD0370,2025-06-01,2025-06-03,Standard Class,CUST026,Meena Das,Home Office,India,Mumbai,Maharashtra,817611,West,PROD054,Furniture,Table,Table Model 5,7044.55,10,0.0,704.46
+ORD0371,2025-01-25,2025-01-28,Standard Class,CUST012,Kiran Patel,Home Office,India,Delhi,Delhi,236659,North,PROD078,Office Supplies,Paper,Paper Model 18,25414.8,1,0.0,2541.48
+ORD0372,2025-06-23,2025-06-30,Standard Class,CUST030,Kiran Patel,Corporate,India,Hyderabad,Telangana,467544,South,PROD076,Office Supplies,Binder,Binder Model 19,43803.8,2,0.3,-2190.19
+ORD0373,2025-04-19,2025-04-22,Standard Class,CUST037,John Peter,Home Office,India,Bengaluru,Karnataka,528497,South,PROD033,Office Supplies,Binder,Binder Model 7,45549.23,1,0.0,4554.92
+ORD0374,2025-01-02,2025-01-08,Standard Class,CUST089,Asha Devi,Corporate,India,Delhi,Delhi,479867,North,PROD014,Technology,Laptop,Laptop Model 5,856.11,7,0.1,42.81
+ORD0375,2025-06-16,2025-06-22,Standard Class,CUST079,Vikram Singh,Home Office,India,Delhi,Delhi,516760,North,PROD027,Office Supplies,Binder,Binder Model 14,21466.3,9,0.2,0.0
+ORD0376,2025-05-23,2025-05-28,Standard Class,CUST040,John Peter,Corporate,India,Delhi,Delhi,911801,North,PROD051,Furniture,Table,Table Model 5,27968.11,2,0.2,0.0
+ORD0377,2025-02-28,2025-03-05,Standard Class,CUST101,Asha Devi,Home Office,India,Chennai,Tamil Nadu,743852,South,PROD007,Technology,Laptop,Laptop Model 6,11115.68,7,0.3,-555.78
+ORD0378,2025-06-12,2025-06-14,Standard Class,CUST012,Priya Singh,Corporate,India,Mumbai,Maharashtra,332542,West,PROD048,Furniture,Chair,Chair Model 3,46330.16,10,0.3,-2316.51
+ORD0379,2025-01-10,2025-01-17,Standard Class,CUST092,John Peter,Consumer,India,Delhi,Delhi,911187,North,PROD023,Office Supplies,Binder,Binder Model 16,32980.67,8,0.2,0.0
+ORD0380,2025-01-03,2025-01-06,Standard Class,CUST079,Arun Kumar,Home Office,India,Bengaluru,Karnataka,137812,South,PROD047,Technology,Mouse,Mouse Model 8,2163.66,1,0.1,108.18
+ORD0381,2025-02-10,2025-02-12,Standard Class,CUST076,Sneha R,Home Office,India,Hyderabad,Telangana,116112,South,PROD009,Office Supplies,Binder,Binder Model 3,33648.27,9,0.3,-1682.41
+ORD0382,2025-03-14,2025-03-21,Standard Class,CUST029,John Peter,Consumer,India,Hyderabad,Telangana,576849,South,PROD052,Technology,Mouse,Mouse Model 19,48182.74,1,0.2,0.0
+ORD0383,2025-03-08,2025-03-11,Standard Class,CUST044,Priya Singh,Home Office,India,Delhi,Delhi,370211,North,PROD069,Office Supplies,Paper,Paper Model 19,4083.11,5,0.2,0.0
+ORD0384,2025-06-27,2025-07-02,Standard Class,CUST088,Kiran Patel,Home Office,India,Bengaluru,Karnataka,128679,South,PROD062,Office Supplies,Binder,Binder Model 4,37994.93,5,0.3,-1899.75
+ORD0385,2025-01-18,2025-01-23,Standard Class,CUST053,Asha Devi,Home Office,India,Kolkata,West Bengal,661671,East,PROD002,Technology,Laptop,Laptop Model 9,35208.22,4,0.2,0.0
+ORD0386,2025-03-15,2025-03-17,Standard Class,CUST061,Asha Devi,Corporate,India,Chennai,Tamil Nadu,329183,South,PROD074,Office Supplies,Binder,Binder Model 9,27950.3,3,0.1,1397.52
+ORD0387,2025-06-24,2025-06-27,Standard Class,CUST027,Sneha R,Consumer,India,Bengaluru,Karnataka,975498,South,PROD032,Office Supplies,Paper,Paper Model 20,36903.74,6,0.2,0.0
+ORD0388,2025-02-09,2025-02-11,Standard Class,CUST079,Ravi Kumar,Home Office,India,Kolkata,West Bengal,144316,East,PROD062,Furniture,Chair,Chair Model 12,47811.09,10,0.3,-2390.55
+ORD0389,2025-03-22,2025-03-27,Standard Class,CUST051,Sneha R,Home Office,India,Mumbai,Maharashtra,234475,West,PROD007,Technology,Mouse,Mouse Model 17,9552.16,7,0.2,0.0
+ORD0390,2025-05-03,2025-05-09,Standard Class,CUST059,Priya Singh,Home Office,India,Mumbai,Maharashtra,643377,West,PROD059,Furniture,Table,Table Model 11,43089.81,1,0.1,2154.49
+ORD0391,2025-01-04,2025-01-11,Standard Class,CUST079,Vikram Singh,Consumer,India,Delhi,Delhi,675210,North,PROD034,Furniture,Table,Table Model 8,5487.02,5,0.2,0.0
+ORD0392,2025-05-01,2025-05-07,Standard Class,CUST054,Asha Devi,Corporate,India,Bengaluru,Karnataka,995825,South,PROD052,Office Supplies,Binder,Binder Model 9,25189.12,8,0.1,1259.46
+ORD0393,2025-02-16,2025-02-22,Standard Class,CUST072,Rahul Sharma,Corporate,India,Chennai,Tamil Nadu,305587,South,PROD019,Furniture,Chair,Chair Model 5,36180.37,8,0.1,1809.02
+ORD0394,2025-01-03,2025-01-06,Standard Class,CUST101,Kiran Patel,Corporate,India,Bengaluru,Karnataka,363165,South,PROD072,Office Supplies,Binder,Binder Model 19,49780.31,1,0.2,0.0
+ORD0395,2025-04-12,2025-04-14,Standard Class,CUST061,Priya Singh,Corporate,India,Chennai,Tamil Nadu,880762,South,PROD043,Technology,Laptop,Laptop Model 9,11165.63,6,0.2,0.0
+ORD0396,2025-04-03,2025-04-09,Standard Class,CUST045,John Peter,Consumer,India,Hyderabad,Telangana,704875,South,PROD074,Technology,Mouse,Mouse Model 18,1481.85,3,0.0,148.19
+ORD0397,2025-03-14,2025-03-18,Standard Class,CUST049,John Peter,Corporate,India,Kolkata,West Bengal,586279,East,PROD019,Office Supplies,Binder,Binder Model 6,22623.04,6,0.0,2262.3
+ORD0398,2025-04-18,2025-04-25,Standard Class,CUST030,Asha Devi,Corporate,India,Chennai,Tamil Nadu,784733,South,PROD038,Technology,Mouse,Mouse Model 9,4416.04,10,0.2,0.0
+ORD0399,2025-06-15,2025-06-20,Standard Class,CUST053,Arun Kumar,Consumer,India,Hyderabad,Telangana,995706,South,PROD003,Office Supplies,Binder,Binder Model 5,37520.83,4,0.3,-1876.04
+ORD0400,2025-06-19,2025-06-23,Standard Class,CUST013,Priya Singh,Corporate,India,Bengaluru,Karnataka,675074,South,PROD007,Technology,Laptop,Laptop Model 1,8762.07,7,0.0,876.21
+ORD0401,2025-05-15,2025-05-17,Standard Class,CUST040,Sneha R,Consumer,India,Delhi,Delhi,873422,North,PROD037,Furniture,Table,Table Model 15,8186.08,3,0.3,-409.3
+ORD0402,2025-02-03,2025-02-09,Standard Class,CUST111,Kiran Patel,Corporate,India,Chennai,Tamil Nadu,666843,South,PROD035,Furniture,Chair,Chair Model 18,33345.68,8,0.2,0.0
+ORD0403,2025-02-04,2025-02-11,Standard Class,CUST068,Meena Das,Corporate,India,Delhi,Delhi,464032,North,PROD062,Technology,Laptop,Laptop Model 18,30080.42,4,0.3,-1504.02
+ORD0404,2025-01-23,2025-01-28,Standard Class,CUST002,Ravi Kumar,Home Office,India,Mumbai,Maharashtra,954987,West,PROD018,Office Supplies,Binder,Binder Model 12,13360.45,5,0.2,0.0
+ORD0405,2025-05-01,2025-05-07,Standard Class,CUST103,Vikram Singh,Home Office,India,Mumbai,Maharashtra,342446,West,PROD001,Furniture,Table,Table Model 18,15330.72,6,0.3,-766.54
+ORD0406,2025-02-18,2025-02-23,Standard Class,CUST107,Rahul Sharma,Consumer,India,Mumbai,Maharashtra,375754,West,PROD011,Technology,Mouse,Mouse Model 14,12869.86,4,0.3,-643.49
+ORD0407,2025-05-13,2025-05-19,Standard Class,CUST053,Sneha R,Consumer,India,Hyderabad,Telangana,291267,South,PROD018,Technology,Mouse,Mouse Model 10,32598.62,2,0.2,0.0
+ORD0408,2025-06-13,2025-06-18,Standard Class,CUST025,Asha Devi,Consumer,India,Hyderabad,Telangana,259540,South,PROD007,Technology,Mouse,Mouse Model 18,35173.39,1,0.3,-1758.67
+ORD0409,2025-02-17,2025-02-19,Standard Class,CUST030,Priya Singh,Consumer,India,Bengaluru,Karnataka,115440,South,PROD064,Office Supplies,Binder,Binder Model 7,35902.2,6,0.0,3590.22
+ORD0410,2025-04-18,2025-04-22,Standard Class,CUST043,Priya Singh,Consumer,India,Mumbai,Maharashtra,158760,West,PROD035,Office Supplies,Binder,Binder Model 13,34998.27,2,0.0,3499.83
+ORD0411,2025-05-20,2025-05-25,Standard Class,CUST016,Sneha R,Corporate,India,Hyderabad,Telangana,908688,South,PROD057,Furniture,Chair,Chair Model 8,40953.91,1,0.0,4095.39
+ORD0412,2025-02-20,2025-02-25,Standard Class,CUST061,Rahul Sharma,Home Office,India,Delhi,Delhi,427270,North,PROD042,Technology,Laptop,Laptop Model 6,33467.39,1,0.1,1673.37
+ORD0413,2025-05-21,2025-05-27,Standard Class,CUST047,Ravi Kumar,Home Office,India,Mumbai,Maharashtra,328367,West,PROD015,Furniture,Table,Table Model 8,32106.74,7,0.1,1605.34
+ORD0414,2025-03-25,2025-03-27,Standard Class,CUST002,Ravi Kumar,Home Office,India,Delhi,Delhi,921533,North,PROD061,Furniture,Table,Table Model 20,6422.65,3,0.1,321.13
+ORD0415,2025-04-06,2025-04-08,Standard Class,CUST120,Ravi Kumar,Consumer,India,Mumbai,Maharashtra,472787,West,PROD020,Furniture,Chair,Chair Model 18,5024.38,2,0.2,0.0
+ORD0416,2025-02-02,2025-02-07,Standard Class,CUST104,Kiran Patel,Home Office,India,Delhi,Delhi,302338,North,PROD003,Furniture,Table,Table Model 13,39533.81,6,0.2,0.0
+ORD0417,2025-02-04,2025-02-08,Standard Class,CUST070,Kiran Patel,Consumer,India,Kolkata,West Bengal,694229,East,PROD024,Furniture,Table,Table Model 18,22156.25,6,0.2,0.0
+ORD0418,2025-03-24,2025-03-31,Standard Class,CUST009,Meena Das,Consumer,India,Delhi,Delhi,571213,North,PROD038,Office Supplies,Binder,Binder Model 9,45766.46,9,0.1,2288.32
+ORD0419,2025-04-04,2025-04-09,Standard Class,CUST080,Asha Devi,Home Office,India,Kolkata,West Bengal,350385,East,PROD042,Furniture,Table,Table Model 3,9683.95,9,0.0,968.4
+ORD0420,2025-04-10,2025-04-13,Standard Class,CUST042,Rahul Sharma,Home Office,India,Delhi,Delhi,437666,North,PROD015,Technology,Mouse,Mouse Model 4,8129.51,9,0.2,0.0
+ORD0421,2025-06-18,2025-06-20,Standard Class,CUST014,Kiran Patel,Consumer,India,Bengaluru,Karnataka,203550,South,PROD005,Furniture,Chair,Chair Model 19,43737.89,7,0.1,2186.89
+ORD0422,2025-06-18,2025-06-23,Standard Class,CUST002,Sneha R,Home Office,India,Chennai,Tamil Nadu,615276,South,PROD011,Technology,Mouse,Mouse Model 15,18634.52,1,0.0,1863.45
+ORD0423,2025-04-03,2025-04-09,Standard Class,CUST106,John Peter,Corporate,India,Hyderabad,Telangana,654718,South,PROD006,Technology,Mouse,Mouse Model 3,39815.35,5,0.0,3981.53
+ORD0424,2025-01-20,2025-01-23,Standard Class,CUST025,Sneha R,Home Office,India,Chennai,Tamil Nadu,788784,South,PROD032,Technology,Laptop,Laptop Model 19,36396.01,3,0.3,-1819.8
+ORD0425,2025-05-23,2025-05-30,Standard Class,CUST087,Kiran Patel,Home Office,India,Kolkata,West Bengal,797557,East,PROD055,Technology,Mouse,Mouse Model 4,5722.95,3,0.2,0.0
+ORD0426,2025-02-16,2025-02-22,Standard Class,CUST120,Asha Devi,Corporate,India,Kolkata,West Bengal,676802,East,PROD042,Office Supplies,Binder,Binder Model 12,8329.73,7,0.3,-416.49
+ORD0427,2025-06-12,2025-06-17,Standard Class,CUST049,Meena Das,Home Office,India,Delhi,Delhi,366431,North,PROD047,Technology,Mouse,Mouse Model 15,12415.77,8,0.1,620.79
+ORD0428,2025-04-12,2025-04-14,Standard Class,CUST114,Vikram Singh,Consumer,India,Hyderabad,Telangana,414922,South,PROD029,Technology,Laptop,Laptop Model 7,29990.26,6,0.1,1499.51
+ORD0429,2025-01-06,2025-01-13,Standard Class,CUST020,Arun Kumar,Corporate,India,Chennai,Tamil Nadu,484914,South,PROD075,Office Supplies,Paper,Paper Model 8,2367.95,4,0.2,0.0
+ORD0430,2025-03-07,2025-03-11,Standard Class,CUST093,Asha Devi,Corporate,India,Delhi,Delhi,281301,North,PROD063,Furniture,Table,Table Model 19,45935.15,2,0.0,4593.52
+ORD0431,2025-06-02,2025-06-09,Standard Class,CUST011,Ravi Kumar,Corporate,India,Kolkata,West Bengal,464831,East,PROD056,Office Supplies,Paper,Paper Model 14,40512.89,2,0.3,-2025.64
+ORD0432,2025-02-28,2025-03-07,Standard Class,CUST007,Vikram Singh,Home Office,India,Kolkata,West Bengal,143182,East,PROD041,Technology,Laptop,Laptop Model 18,38982.22,10,0.3,-1949.11
+ORD0433,2025-02-08,2025-02-12,Standard Class,CUST058,John Peter,Home Office,India,Bengaluru,Karnataka,629247,South,PROD012,Technology,Laptop,Laptop Model 8,3000.73,7,0.3,-150.04
+ORD0434,2025-03-16,2025-03-21,Standard Class,CUST071,Rahul Sharma,Corporate,India,Hyderabad,Telangana,189211,South,PROD052,Furniture,Chair,Chair Model 17,4585.98,7,0.0,458.6
+ORD0435,2025-06-28,2025-07-01,Standard Class,CUST084,John Peter,Consumer,India,Delhi,Delhi,688426,North,PROD079,Furniture,Table,Table Model 17,10306.37,4,0.3,-515.32
+ORD0436,2025-03-04,2025-03-06,Standard Class,CUST015,Rahul Sharma,Corporate,India,Hyderabad,Telangana,483010,South,PROD045,Office Supplies,Binder,Binder Model 7,34394.53,6,0.0,3439.45
+ORD0437,2025-03-30,2025-04-05,Standard Class,CUST079,Kiran Patel,Home Office,India,Hyderabad,Telangana,252901,South,PROD057,Technology,Laptop,Laptop Model 2,8878.14,4,0.2,0.0
+ORD0438,2025-02-21,2025-02-28,Standard Class,CUST095,Ravi Kumar,Consumer,India,Kolkata,West Bengal,751168,East,PROD019,Office Supplies,Paper,Paper Model 10,42711.83,1,0.0,4271.18
+ORD0439,2025-03-29,2025-04-05,Standard Class,CUST027,Meena Das,Consumer,India,Mumbai,Maharashtra,313701,West,PROD070,Furniture,Table,Table Model 17,23823.92,5,0.2,0.0
+ORD0440,2025-05-21,2025-05-26,Standard Class,CUST049,John Peter,Home Office,India,Kolkata,West Bengal,652388,East,PROD006,Technology,Laptop,Laptop Model 9,35088.38,3,0.0,3508.84
+ORD0441,2025-01-16,2025-01-20,Standard Class,CUST009,Rahul Sharma,Home Office,India,Chennai,Tamil Nadu,384489,South,PROD047,Furniture,Table,Table Model 4,23515.56,1,0.0,2351.56
+ORD0442,2025-03-16,2025-03-23,Standard Class,CUST116,Asha Devi,Corporate,India,Mumbai,Maharashtra,726111,West,PROD069,Office Supplies,Paper,Paper Model 3,25672.75,3,0.0,2567.28
+ORD0443,2025-02-20,2025-02-26,Standard Class,CUST043,Kiran Patel,Corporate,India,Chennai,Tamil Nadu,880550,South,PROD021,Office Supplies,Paper,Paper Model 1,12745.91,6,0.2,0.0
+ORD0444,2025-06-25,2025-06-29,Standard Class,CUST104,Ravi Kumar,Home Office,India,Bengaluru,Karnataka,370196,South,PROD050,Office Supplies,Binder,Binder Model 1,49801.72,9,0.2,0.0
+ORD0445,2025-03-13,2025-03-16,Standard Class,CUST094,Rahul Sharma,Home Office,India,Mumbai,Maharashtra,810929,West,PROD079,Furniture,Table,Table Model 8,33018.12,7,0.0,3301.81
+ORD0446,2025-03-03,2025-03-09,Standard Class,CUST058,Meena Das,Consumer,India,Hyderabad,Telangana,316800,South,PROD018,Furniture,Table,Table Model 19,45531.9,9,0.2,0.0
+ORD0447,2025-06-25,2025-06-28,Standard Class,CUST056,Arun Kumar,Home Office,India,Kolkata,West Bengal,692282,East,PROD021,Furniture,Table,Table Model 11,35404.25,2,0.1,1770.21
+ORD0448,2025-05-23,2025-05-29,Standard Class,CUST094,Ravi Kumar,Corporate,India,Bengaluru,Karnataka,534152,South,PROD053,Technology,Laptop,Laptop Model 10,16221.08,8,0.1,811.05
+ORD0449,2025-06-13,2025-06-20,Standard Class,CUST004,John Peter,Home Office,India,Bengaluru,Karnataka,379825,South,PROD078,Office Supplies,Paper,Paper Model 19,5785.19,10,0.1,289.26
+ORD0450,2025-03-01,2025-03-07,Standard Class,CUST089,Kiran Patel,Consumer,India,Kolkata,West Bengal,626725,East,PROD078,Furniture,Chair,Chair Model 16,1791.18,6,0.0,179.12
+ORD0451,2025-02-17,2025-02-22,Standard Class,CUST005,Rahul Sharma,Consumer,India,Bengaluru,Karnataka,382967,South,PROD053,Office Supplies,Binder,Binder Model 8,8607.43,4,0.1,430.37
+ORD0452,2025-02-22,2025-02-24,Standard Class,CUST111,Kiran Patel,Consumer,India,Delhi,Delhi,548324,North,PROD052,Furniture,Table,Table Model 2,24752.17,10,0.2,0.0
+ORD0453,2025-04-08,2025-04-15,Standard Class,CUST067,Priya Singh,Corporate,India,Delhi,Delhi,579094,North,PROD006,Office Supplies,Binder,Binder Model 8,46987.39,9,0.0,4698.74
+ORD0454,2025-05-18,2025-05-23,Standard Class,CUST025,Vikram Singh,Corporate,India,Delhi,Delhi,517375,North,PROD039,Technology,Laptop,Laptop Model 10,19676.19,8,0.0,1967.62
+ORD0455,2025-02-12,2025-02-17,Standard Class,CUST060,Kiran Patel,Consumer,India,Kolkata,West Bengal,857750,East,PROD065,Office Supplies,Paper,Paper Model 4,26090.0,3,0.1,1304.5
+ORD0456,2025-05-30,2025-06-06,Standard Class,CUST004,Arun Kumar,Corporate,India,Mumbai,Maharashtra,718990,West,PROD026,Technology,Laptop,Laptop Model 15,20971.19,2,0.3,-1048.56
+ORD0457,2025-03-06,2025-03-10,Standard Class,CUST015,Kiran Patel,Home Office,India,Kolkata,West Bengal,480573,East,PROD011,Technology,Laptop,Laptop Model 17,36796.49,7,0.0,3679.65
+ORD0458,2025-05-11,2025-05-17,Standard Class,CUST117,Asha Devi,Home Office,India,Delhi,Delhi,791567,North,PROD020,Furniture,Table,Table Model 6,19340.05,3,0.1,967.0
+ORD0459,2025-02-15,2025-02-22,Standard Class,CUST037,Arun Kumar,Consumer,India,Hyderabad,Telangana,237962,South,PROD026,Furniture,Table,Table Model 1,15821.16,10,0.3,-791.06
+ORD0460,2025-03-06,2025-03-08,Standard Class,CUST078,Kiran Patel,Consumer,India,Mumbai,Maharashtra,327408,West,PROD076,Office Supplies,Binder,Binder Model 16,27403.31,8,0.0,2740.33
+ORD0461,2025-04-15,2025-04-20,Standard Class,CUST080,Meena Das,Consumer,India,Bengaluru,Karnataka,151295,South,PROD024,Furniture,Chair,Chair Model 5,44167.31,1,0.2,0.0
+ORD0462,2025-06-17,2025-06-21,Standard Class,CUST043,Priya Singh,Consumer,India,Chennai,Tamil Nadu,214176,South,PROD054,Furniture,Chair,Chair Model 6,33516.33,3,0.2,0.0
+ORD0463,2025-06-22,2025-06-26,Standard Class,CUST120,Ravi Kumar,Consumer,India,Mumbai,Maharashtra,905843,West,PROD039,Technology,Laptop,Laptop Model 11,37592.07,6,0.2,0.0
+ORD0464,2025-04-08,2025-04-10,Standard Class,CUST089,Vikram Singh,Corporate,India,Hyderabad,Telangana,652654,South,PROD053,Office Supplies,Paper,Paper Model 17,23805.43,4,0.0,2380.54
+ORD0465,2025-06-28,2025-07-01,Standard Class,CUST062,John Peter,Home Office,India,Chennai,Tamil Nadu,401137,South,PROD055,Technology,Laptop,Laptop Model 20,28782.67,6,0.0,2878.27
+ORD0466,2025-03-08,2025-03-14,Standard Class,CUST067,Kiran Patel,Corporate,India,Bengaluru,Karnataka,947228,South,PROD024,Technology,Mouse,Mouse Model 20,30907.35,4,0.3,-1545.37
+ORD0467,2025-03-16,2025-03-19,Standard Class,CUST095,Sneha R,Home Office,India,Chennai,Tamil Nadu,534773,South,PROD053,Furniture,Chair,Chair Model 2,23511.84,6,0.0,2351.18
+ORD0468,2025-03-31,2025-04-06,Standard Class,CUST033,Priya Singh,Corporate,India,Chennai,Tamil Nadu,414870,South,PROD065,Technology,Laptop,Laptop Model 18,32210.61,6,0.2,0.0
+ORD0469,2025-01-02,2025-01-04,Standard Class,CUST107,Arun Kumar,Consumer,India,Hyderabad,Telangana,446569,South,PROD044,Technology,Mouse,Mouse Model 16,20104.44,8,0.0,2010.44
+ORD0470,2025-01-10,2025-01-17,Standard Class,CUST060,Rahul Sharma,Home Office,India,Bengaluru,Karnataka,158743,South,PROD067,Furniture,Table,Table Model 10,31546.42,10,0.2,0.0
+ORD0471,2025-06-23,2025-06-27,Standard Class,CUST103,Asha Devi,Consumer,India,Bengaluru,Karnataka,256557,South,PROD036,Technology,Laptop,Laptop Model 1,29081.18,6,0.2,0.0
+ORD0472,2025-04-07,2025-04-14,Standard Class,CUST077,Priya Singh,Corporate,India,Delhi,Delhi,839525,North,PROD041,Technology,Laptop,Laptop Model 2,30481.61,5,0.1,1524.08
+ORD0473,2025-04-16,2025-04-18,Standard Class,CUST028,Meena Das,Corporate,India,Hyderabad,Telangana,283514,South,PROD015,Office Supplies,Paper,Paper Model 12,22869.36,1,0.2,0.0
+ORD0474,2025-02-21,2025-02-23,Standard Class,CUST025,Asha Devi,Corporate,India,Mumbai,Maharashtra,868020,West,PROD068,Office Supplies,Paper,Paper Model 10,45295.31,6,0.1,2264.77
+ORD0475,2025-02-06,2025-02-08,Standard Class,CUST050,Meena Das,Consumer,India,Bengaluru,Karnataka,104309,South,PROD040,Technology,Laptop,Laptop Model 2,36366.25,10,0.3,-1818.31
+ORD0476,2025-01-23,2025-01-27,Standard Class,CUST003,John Peter,Corporate,India,Chennai,Tamil Nadu,769883,South,PROD027,Office Supplies,Paper,Paper Model 11,26268.6,4,0.2,0.0
+ORD0477,2025-02-19,2025-02-23,Standard Class,CUST020,Arun Kumar,Corporate,India,Mumbai,Maharashtra,220020,West,PROD002,Office Supplies,Binder,Binder Model 20,33720.64,9,0.2,0.0
+ORD0478,2025-05-12,2025-05-14,Standard Class,CUST091,Vikram Singh,Home Office,India,Delhi,Delhi,356717,North,PROD022,Furniture,Table,Table Model 3,16265.0,5,0.1,813.25
+ORD0479,2025-06-06,2025-06-10,Standard Class,CUST116,Ravi Kumar,Consumer,India,Chennai,Tamil Nadu,502233,South,PROD007,Technology,Mouse,Mouse Model 3,6938.66,7,0.3,-346.93
+ORD0480,2025-04-11,2025-04-14,Standard Class,CUST105,Sneha R,Home Office,India,Delhi,Delhi,895242,North,PROD069,Technology,Mouse,Mouse Model 3,18103.4,8,0.2,0.0
+ORD0481,2025-05-26,2025-05-29,Standard Class,CUST061,Sneha R,Consumer,India,Chennai,Tamil Nadu,250703,South,PROD079,Furniture,Table,Table Model 9,23051.42,6,0.3,-1152.57
+ORD0482,2025-04-11,2025-04-14,Standard Class,CUST009,Kiran Patel,Consumer,India,Hyderabad,Telangana,468512,South,PROD062,Technology,Mouse,Mouse Model 15,22937.51,3,0.0,2293.75
+ORD0483,2025-03-14,2025-03-18,Standard Class,CUST042,Meena Das,Home Office,India,Delhi,Delhi,174369,North,PROD039,Technology,Laptop,Laptop Model 18,5595.14,8,0.0,559.51
+ORD0484,2025-04-13,2025-04-19,Standard Class,CUST062,Rahul Sharma,Consumer,India,Delhi,Delhi,457264,North,PROD027,Office Supplies,Paper,Paper Model 19,12562.71,7,0.1,628.14
+ORD0485,2025-04-22,2025-04-28,Standard Class,CUST095,John Peter,Corporate,India,Bengaluru,Karnataka,219876,South,PROD076,Office Supplies,Paper,Paper Model 20,33299.31,8,0.0,3329.93
+ORD0486,2025-03-25,2025-03-31,Standard Class,CUST009,John Peter,Consumer,India,Bengaluru,Karnataka,818807,South,PROD077,Furniture,Table,Table Model 13,15747.77,6,0.3,-787.39
+ORD0487,2025-05-07,2025-05-14,Standard Class,CUST114,John Peter,Home Office,India,Chennai,Tamil Nadu,949178,South,PROD001,Technology,Laptop,Laptop Model 5,11271.78,3,0.1,563.59
+ORD0488,2025-04-26,2025-05-02,Standard Class,CUST027,Asha Devi,Corporate,India,Delhi,Delhi,697978,North,PROD039,Office Supplies,Binder,Binder Model 14,29107.61,6,0.1,1455.38
+ORD0489,2025-01-23,2025-01-29,Standard Class,CUST048,Meena Das,Consumer,India,Bengaluru,Karnataka,100884,South,PROD072,Furniture,Table,Table Model 12,42699.01,2,0.0,4269.9
+ORD0490,2025-03-14,2025-03-16,Standard Class,CUST092,Rahul Sharma,Corporate,India,Kolkata,West Bengal,500099,East,PROD056,Furniture,Table,Table Model 18,29713.11,4,0.2,0.0
+ORD0491,2025-06-19,2025-06-22,Standard Class,CUST108,Rahul Sharma,Consumer,India,Bengaluru,Karnataka,402483,South,PROD017,Office Supplies,Paper,Paper Model 5,27993.37,1,0.2,0.0
+ORD0492,2025-01-19,2025-01-26,Standard Class,CUST018,Priya Singh,Consumer,India,Kolkata,West Bengal,773440,East,PROD054,Furniture,Chair,Chair Model 15,44301.99,10,0.3,-2215.1
+ORD0493,2025-04-19,2025-04-25,Standard Class,CUST050,Asha Devi,Consumer,India,Delhi,Delhi,294816,North,PROD055,Furniture,Table,Table Model 20,21494.17,1,0.3,-1074.71
+ORD0494,2025-05-28,2025-06-02,Standard Class,CUST119,Meena Das,Home Office,India,Kolkata,West Bengal,484795,East,PROD005,Technology,Laptop,Laptop Model 2,25335.58,10,0.3,-1266.78
+ORD0495,2025-05-04,2025-05-11,Standard Class,CUST019,Meena Das,Corporate,India,Delhi,Delhi,587521,North,PROD067,Office Supplies,Paper,Paper Model 3,24335.88,9,0.0,2433.59
+ORD0496,2025-06-06,2025-06-08,Standard Class,CUST088,Meena Das,Home Office,India,Kolkata,West Bengal,427679,East,PROD079,Furniture,Table,Table Model 2,37213.46,6,0.0,3721.35
+ORD0497,2025-05-17,2025-05-19,Standard Class,CUST054,Asha Devi,Corporate,India,Delhi,Delhi,403257,North,PROD022,Office Supplies,Binder,Binder Model 2,45349.73,10,0.2,0.0
+ORD0498,2025-03-19,2025-03-26,Standard Class,CUST074,Ravi Kumar,Home Office,India,Chennai,Tamil Nadu,405925,South,PROD080,Technology,Mouse,Mouse Model 1,31650.35,5,0.1,1582.52
+ORD0499,2025-05-05,2025-05-07,Standard Class,CUST036,Vikram Singh,Consumer,India,Hyderabad,Telangana,877444,South,PROD015,Furniture,Chair,Chair Model 20,12976.52,3,0.2,0.0
+ORD0500,2025-06-01,2025-06-08,Standard Class,CUST101,Sneha R,Corporate,India,Hyderabad,Telangana,289592,South,PROD068,Furniture,Table,Table Model 2,40488.11,6,0.2,0.0
