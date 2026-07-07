@@ -19,6 +19,7 @@ This project analyzes sales data using SQL, Python, and Power BI to generate bus
 
 ## 📂 Project Structure
 
+```
 Sales-Analysis-Dashboard/
 │
 ├── Dataset/
@@ -28,6 +29,7 @@ Sales-Analysis-Dashboard/
 ├── Output/
 ├── PowerBI/
 └── README.md
+```
 
 ---
 
@@ -73,4 +75,4 @@ Sales-Analysis-Dashboard/
 
 ## 👨‍💻 Author
 
-Hari Haran
+**Hari Haran**
